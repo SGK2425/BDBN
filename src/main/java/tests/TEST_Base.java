@@ -11,7 +11,6 @@ import org.testng.annotations.BeforeClass;
 
 
 public class TEST_Base extends PageObject_Base {
-
     @BeforeClass
     public static void setUp() {
         try {
