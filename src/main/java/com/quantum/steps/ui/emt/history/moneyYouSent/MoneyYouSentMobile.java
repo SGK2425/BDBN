@@ -1,0 +1,178 @@
+package com.quantum.steps.ui.emt.history.moneyYouSent;
+
+import com.quantum.locale.LocaleWeb;
+import com.quantum.steps.AutomationData;
+import com.quantum.steps.Logger;
+import com.quantum.steps.ui.globals.freddy.GlobalsWeb;
+import com.quantum.steps.ui.globals.freddy.Table;
+import com.quantum.steps.ui.globals.freddy.TableList;
+import org.json.simple.JSONObject;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.pagefactory.ByChained;
+import org.testng.Assert;
+
+import java.math.BigDecimal;
+import java.util.*;
+
+public class MoneyYouSentMobile extends MoneyYouSentBase {
+
+    public static final By moneyYouSentTableXpath = By.xpath("//app-emt-history-send//fdc-table");
+    public static final By moneyYouSentTableRowXpath = By.xpath("//app-emt-history-send//fdc-table//fdc-list-item");
+    static final By moneyYouSentTableListXpath = By.xpath("//app-emt-history-send//fdc-table//fdc-table-list");
+    static final By uiTransactionStatus = By.xpath("//div[contains(@class, 'fdc-body2')]");
+
+    @Override
+    public void searchMoneyYouSentDetailsAndOpenDetails() throws Exception {
+        int rowNumberToClick = searchAndVerifyDetailsOnMoneyYouSent(false);
+        TableList t = new TableList.Builder(moneyYouSentTableXpath)
+                .withBody(moneyYouSentTableListXpath)
+                .withEmptyBody(GlobalsWeb.tableEmptyLocator)
+                .build();
+        t.setPaginationSection(moneyYouSentPaginationSectionXpath);
+
+        t.setPaginationSection(moneyYouSentPaginationSectionXpath);
+
+        Assert.assertTrue(rowNumberToClick > 0, "Searched record not found on the table");
+        Logger.logComment(String.format("Row Num to click: '%s'", rowNumberToClick));
+
+        t.setPaginationSection(moneyYouSentPaginationSectionXpath);
+        common.scrollAndClickElement(t.getTableRow(rowNumberToClick));
+
+        waitForAnElementPresenceToBeLocatedBy(new ByChained(moneySentDetailsPageXpath, detailsPageContentXpath), AutomationData.WAIT_TIME_60S);
+        waitForElementToPresentAndDisplayed(new ByChained(moneySentDetailsPageXpath, cancelRequestButtonXpath), AutomationData.WAIT_TIME_60S);
+    }
+
+    /**
+     * Internal method used to find the matching transaction created in the session
+     * Searches the records and open Details page iteratively to verify the Money You sent Confirmation on Table
+     * It will match confirmation number on Details and the confirmation Number expected in session
+     * Also validates the Details Page if confirmation Number matches
+     *
+     * @throws Exception - Exception
+     */
+    @Override
+    public int searchAndVerifyDetailsOnMoneyYouSent(boolean autoDepositTransaction) throws Exception {
+        waitForAnElementPresenceToBeLocatedBy(moneyYouSentTableXpath, AutomationData.WAIT_TIME_60S);
+        waitForAnElementPresenceToBeLocatedBy(moneyYouSentTableRowXpath, AutomationData.WAIT_TIME_1S);
+
+        // Build Table List
+        TableList t = new TableList.Builder(moneyYouSentTableXpath)
+                .withBody(moneyYouSentTableListXpath)
+                .withEmptyBody(GlobalsWeb.tableEmptyLocator)
+                .build();
+        t.setPaginationSection(moneyYouSentPaginationSectionXpath);
+
+        // Get pending money Transfers from transaction object
+        int count = moneyTransfer.getCountOfPendingMoneyTransfers();
+        int rowNumber = 0;
+
+        // Loop through Pending transactions from transaction object
+        for (int i = 0; i < count; i++) {
+            JSONObject transaction = moneyTransfer.getPendingTransaction(i);
+            String expectedDate = transaction.get(moneyTransfer.getMoneyTransferDateKey()).toString();
+            String expectedAmount = transaction.get(moneyTransfer.getAmountKey()).toString().replace("$", "");
+            String confirmationNumber = transaction.get(moneyTransfer.getConfirmationKey()).toString();
+            expectedAmount = common.getCurrencyFormat(new BigDecimal(expectedAmount));
+
+            List<String> listOfValuesToSearch = new LinkedList<>();
+            listOfValuesToSearch.add(expectedAmount);
+            listOfValuesToSearch.add(transaction.get(moneyTransfer.getContactNameKey()).toString());
+            Logger.logComment("Searching for values: " + listOfValuesToSearch);
+
+            // Get Rows that match values of transactions we are interested in
+            List<WebElement> matchingRowNumbers = t.searchTableGetAllRowNumbersFromDateGroup(listOfValuesToSearch, expectedDate, 100);
+            Assert.assertTrue(matchingRowNumbers.size() > 0, "Search record not found in the table");
+
+            // Loop through each matched row to identify exact transaction. Confirmation Number is unique for each transaction, so we can match based on confirmation number.
+            for (WebElement rowToClick : matchingRowNumbers) {
+                rowNumber++;
+                scrollToElement(rowToClick);
+                t.getTableRow(rowToClick).click();
+                String transactionStatus = rowToClick.findElement(uiTransactionStatus).getAttribute("innerText").trim();
+                Logger.logComment("transactionStatus: " + transactionStatus);
+
+                // Select each matched transaction and get its confirmation number from details screen.
+                boolean matchingConfirmationNumber = emtHistory.clickOnContactAndCheckConfirmationNumberOnDetails(rowToClick, confirmationNumber, moneySentDetailsPageXpath);
+
+                if (matchingConfirmationNumber) {
+                    // Verify Details Page if confirmation number matches.
+                    verifyMoneySentDetails(confirmationNumber, transactionStatus, autoDepositTransaction);
+                    Logger.logComment(String.format("'%s' confirmation number found on Money Sent", confirmationNumber));
+                    moneyYouRequested.clickOnETransferHistoryBreadCrumbLink();
+                    return rowNumber;
+                } else {
+                    // Back from details page in case transaction is not matching confirmation number
+                    moneyYouRequested.clickOnETransferHistoryBreadCrumbLink();
+                }
+            }
+        }
+        return 0;
+    }
+
+    @Override
+    public void moneyYouSentSearchListAndClickCancel() throws Exception {
+        int rowNumberToClick = searchAndVerifyDetailsOnMoneyYouSent(false);
+        Assert.assertTrue(rowNumberToClick >= 0, "Searched record not found on the table");
+        Logger.logComment(String.format("Row Num to click: '%s'", rowNumberToClick));
+        Table t = new Table.Builder(moneyYouSentTableXpath)
+                .withHeaderColumns(GlobalsWeb.tableHeader)
+                .withBody(GlobalsWeb.tableBody)
+                .withBodyRows(GlobalsWeb.tableRows)
+                .withDescriptionColName(LocaleWeb.Table.descriptionHeaderLabel)
+                .withHeaderColSortingIconAttribute(GlobalsWeb.tableSortIconAttribute)
+                .withEmptyBody(GlobalsWeb.tableEmptyLocator) // to check if table is empty
+                .build();
+        t.setPaginationSection(moneyYouSentPaginationSectionXpath);
+        Map<String, WebElement> expectedHdrWebElemMap = t.getTableRowElements(rowNumberToClick);
+        String transactionStatus = expectedHdrWebElemMap.get(LocaleWeb.ETransfer.statusLabel.toLowerCase()).findElement(uiTransactionStatus).getAttribute("innerText").trim();
+        if (!transactionStatus.equalsIgnoreCase(LocaleWeb.ETransfer.cancelled)) {
+            expectedHdrWebElemMap.get(LocaleWeb.ETransfer.statusLabel.toLowerCase()).findElement(By.xpath(String.format(".//*[contains(@aria-label,'%s')]", LocaleWeb.EMTHistory.cancelButtonLabel))).click();
+        }
+    }
+
+    @Override
+    public void moneyYouSentSearchListAndClickSendReminder() throws Exception {
+        Logger.logComment("No Send Reminder button on Mobile Table List, hence no need to click on Send Reminder");
+    }
+
+    @Override
+    public void verifyColumnsMoneyYouSentTable() throws Exception {
+        waitForAnElementPresenceToBeLocatedBy(dateHeadingColumnXpath, AutomationData.WAIT_TIME_60S);
+        Table t = new Table.Builder(moneyYouSentTableXpath)
+                .withHeaderColumns(GlobalsWeb.tableHeader)
+                .withBody(GlobalsWeb.tableBody)
+                .withBodyRows(GlobalsWeb.tableRows)
+                .withDescriptionColName(LocaleWeb.Table.descriptionHeaderLabel)
+                .withHeaderColSortingIconAttribute(GlobalsWeb.tableSortIconAttribute)
+                .withEmptyBody(GlobalsWeb.tableEmptyLocator) // to check if table is empty
+                .build();
+        ArrayList<String> columnsList = new ArrayList<>(Collections.emptyList());
+        columnsList.add(LocaleWeb.ETransfer.dateLabel);
+        columnsList.add(LocaleWeb.ETransfer.contactLabel);
+        columnsList.add(LocaleWeb.ETransfer.amountLabel);
+        columnsList.add(LocaleWeb.ETransfer.statusLabel);
+        for (String column : columnsList) {
+            int colIndex = t.getColumnIndexFromHeader(column);
+            Logger.logComment(String.format("Verifying '%s' column presence", column));
+            Assert.assertTrue(colIndex >= 0, String.format("'%s' column expected in the Money You Sent Table not found", column));
+        }
+    }
+
+    @Override
+    public void verifyDefaultSortingForMoneyYouSentTable() throws Exception {
+        waitForAnElementPresenceToBeLocatedBy(moneyYouSentTableXpath, AutomationData.WAIT_TIME_60S);
+        waitForAnElementPresenceToBeLocatedBy(moneyYouSentTableRowXpath, AutomationData.WAIT_TIME_60S);
+        Table t = new Table.Builder(moneyYouSentTableXpath)
+                .withHeaderColumns(GlobalsWeb.tableHeader)
+                .withBody(GlobalsWeb.tableBody)
+                .withBodyRows(GlobalsWeb.tableRows)
+                .withDescriptionColName(LocaleWeb.Table.descriptionHeaderLabel)
+                .withHeaderColSortingIconAttribute(GlobalsWeb.tableSortIconAttribute)
+                .withEmptyBody(GlobalsWeb.tableEmptyLocator) // to check if table is empty
+                .build();
+        t.setPaginationSection(moneyYouSentPaginationSectionXpath);
+        t.assertDefaultSorting(LocaleWeb.ETransfer.dateLabel, Table.WhatDataType.DATE, "class",
+                Table.tableSortIndAttributeDsc, AutomationData.WAIT_TIME_20S);
+    }
+}

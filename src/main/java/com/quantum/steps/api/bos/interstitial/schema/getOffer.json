@@ -1,0 +1,131 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1617800462.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "GetOfferRs"
+  ],
+  "properties": {
+    "GetOfferRs": {
+      "$id": "#root/GetOfferRs",
+      "title": "Getofferrs",
+      "type": "object",
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ],
+      "properties": {
+        "HdrRs": {
+          "$id": "#root/GetOfferRs/HdrRs",
+          "title": "Hdrrs",
+          "type": "object",
+          "required": [
+            "callStatus",
+            "hostName",
+            "rqUID",
+            "serverDate",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ],
+          "properties": {
+            "callStatus": {
+              "$id": "#root/GetOfferRs/HdrRs/callStatus",
+              "title": "Callstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Success"
+              ],
+              "pattern": "^.*$"
+            },
+            "hostName": {
+              "$id": "#root/GetOfferRs/HdrRs/hostName",
+              "title": "Hostname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "OLBAPP"
+              ],
+              "pattern": "^.*$"
+            },
+            "rqUID": {
+              "$id": "#root/GetOfferRs/HdrRs/rqUID",
+              "title": "Rquid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "16FD28B6685F"
+              ],
+              "pattern": "^.*$"
+            },
+            "serverDate": {
+              "$id": "#root/GetOfferRs/HdrRs/serverDate",
+              "title": "Serverdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "2021-04-07T08:57:03.178"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceToken": {
+              "$id": "#root/GetOfferRs/HdrRs/mfaDeviceToken",
+              "title": "Mfadevicetoken",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "PMV6GZGRV6t3aOt7NCDqhnQcmxeNRAb%2F0lADlmf0GI1fXtVfAR5Ds9%2F4iXsbcGBxewe%2Bgn1FruQcNfsEKSr8wr8gFQww%3D%3D"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceTokenExpire": {
+              "$id": "#root/GetOfferRs/HdrRs/mfaDeviceTokenExpire",
+              "title": "Mfadevicetokenexpire",
+              "type": "integer",
+              "examples": [
+                365
+              ],
+              "default": 0
+            }
+          }
+        }
+      ,
+        "BodyRs": {
+          "$id": "#root/GetOfferRs/BodyRs",
+          "title": "Bodyrs",
+          "type": "object",
+          "required": [
+            "sourceUrl",
+            "trusteerInterstitial"
+          ],
+          "properties": {
+            "sourceUrl": {
+              "$id": "#root/GetOfferRs/BodyRs/sourceUrl",
+              "title": "Sourceurl",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "/LME/Marketing/Targeted_Interstitial/September2016/en/CCLimitIncrease.html?magicId=b9d006dee0075f8fca88f945c1416316"
+              ],
+              "pattern": "^.*$"
+            },
+            "trusteerInterstitial": {
+              "$id": "#root/GetOfferRs/BodyRs/trusteerInterstitial",
+              "title": "Trusteerinterstitial",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "false"
+              ],
+              "pattern": "^.*$"
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}

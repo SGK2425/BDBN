@@ -1,0 +1,72 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "PreAuthorizedBillPaymentRs": {
+      "type": "object",
+      "properties": {
+        "HdrRs": {
+          "type": "object",
+          "properties": {
+            "callStatus": {
+              "type": "string"
+            },
+            "hostName": {
+              "type": "string"
+            },
+            "rqUID": {
+              "type": "string"
+            },
+            "serverDate": {
+              "type": "string"
+            },
+            "mfaDeviceToken": {
+              "type": "string"
+            },
+            "mfaDeviceTokenExpire": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "callStatus",
+            "hostName",
+            "rqUID",
+            "serverDate",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ]
+        },
+        "BodyRs": {
+          "type": "object",
+          "properties": {
+            "accountToIndex": {
+              "type": "string"
+            },
+            "accountFrom": {
+              "type": "string"
+            },
+            "paymentOption": {
+              "type": "string"
+            },
+            "referenceNumber": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "accountToIndex",
+            "accountFrom",
+            "paymentOption",
+            "referenceNumber"
+          ]
+        }
+      },
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ]
+    }
+  },
+  "required": [
+    "PreAuthorizedBillPaymentRs"
+  ]
+}

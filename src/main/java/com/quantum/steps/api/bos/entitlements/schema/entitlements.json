@@ -1,0 +1,626 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "EntitlementsRs": {
+      "type": "object",
+      "properties": {
+        "HdrRs": {
+          "type": "object",
+          "properties": {
+            "callStatus": {
+              "type": "string"
+            },
+            "hostName": {
+              "type": "string"
+            },
+            "rqUID": {
+              "type": "string"
+            },
+            "serverDate": {
+              "type": "string"
+            },
+            "mfaDeviceToken": {
+              "type": "string"
+            },
+            "mfaDeviceTokenExpire": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "callStatus",
+            "hostName",
+            "rqUID",
+            "serverDate",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ]
+        },
+        "BodyRs": {
+          "type": "object",
+          "properties": {
+            "bankAccounts": {
+              "type": "array",
+              "items": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "accountNumber": {
+                      "type": "string"
+                    },
+                    "allowStopPayment": {
+                      "type": "boolean"
+                    },
+                    "allowOrderCheques": {
+                      "type": "boolean"
+                    },
+                    "allowTraceCheques": {
+                      "type": "boolean"
+                    },
+                    "allowDownloadDetails": {
+                      "type": "boolean"
+                    },
+                    "allowViewEStatements": {
+                      "type": "boolean"
+                    },
+                    "allowServiceChargeInquiry": {
+                      "type": "boolean"
+                    },
+                    "allowOrderForeignCurrency": {
+                      "type": "boolean"
+                    },
+                    "allowChangeStatementOption": {
+                      "type": "boolean"
+                    },
+                    "allowBillPaymentsMakePaymentAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowInteracETransfersSendMoneyAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowInteracETransfersReceiveMoneyAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowWesternUnionMoneyTransfersSendMoneyAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowCRADirectDepositAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowFundTransferPreauthorizedPaymentAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowTransfersMakeTransferAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowTransfersMakeTransferAsFromAccount": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "accountNumber",
+                    "allowStopPayment",
+                    "allowOrderCheques",
+                    "allowTraceCheques",
+                    "allowDownloadDetails",
+                    "allowViewEStatements",
+                    "allowServiceChargeInquiry",
+                    "allowOrderForeignCurrency",
+                    "allowChangeStatementOption",
+                    "allowBillPaymentsMakePaymentAsFromAccount",
+                    "allowInteracETransfersSendMoneyAsFromAccount",
+                    "allowInteracETransfersReceiveMoneyAsToAccount",
+                    "allowWesternUnionMoneyTransfersSendMoneyAsFromAccount",
+                    "allowCRADirectDepositAsToAccount",
+                    "allowFundTransferPreauthorizedPaymentAsFromAccount",
+                    "allowTransfersMakeTransferAsToAccount",
+                    "allowTransfersMakeTransferAsFromAccount"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "accountNumber": {
+                      "type": "string"
+                    },
+                    "allowStopPayment": {
+                      "type": "boolean"
+                    },
+                    "allowOrderCheques": {
+                      "type": "boolean"
+                    },
+                    "allowTraceCheques": {
+                      "type": "boolean"
+                    },
+                    "allowDownloadDetails": {
+                      "type": "boolean"
+                    },
+                    "allowViewEStatements": {
+                      "type": "boolean"
+                    },
+                    "allowServiceChargeInquiry": {
+                      "type": "boolean"
+                    },
+                    "allowOrderForeignCurrency": {
+                      "type": "boolean"
+                    },
+                    "allowChangeStatementOption": {
+                      "type": "boolean"
+                    },
+                    "allowBillPaymentsMakePaymentAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowInteracETransfersSendMoneyAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowInteracETransfersReceiveMoneyAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowWesternUnionMoneyTransfersSendMoneyAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowCRADirectDepositAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowFundTransferPreauthorizedPaymentAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowTransfersMakeTransferAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowTransfersMakeTransferAsFromAccount": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "accountNumber",
+                    "allowStopPayment",
+                    "allowOrderCheques",
+                    "allowTraceCheques",
+                    "allowDownloadDetails",
+                    "allowViewEStatements",
+                    "allowServiceChargeInquiry",
+                    "allowOrderForeignCurrency",
+                    "allowChangeStatementOption",
+                    "allowBillPaymentsMakePaymentAsFromAccount",
+                    "allowInteracETransfersSendMoneyAsFromAccount",
+                    "allowInteracETransfersReceiveMoneyAsToAccount",
+                    "allowWesternUnionMoneyTransfersSendMoneyAsFromAccount",
+                    "allowCRADirectDepositAsToAccount",
+                    "allowFundTransferPreauthorizedPaymentAsFromAccount",
+                    "allowTransfersMakeTransferAsToAccount",
+                    "allowTransfersMakeTransferAsFromAccount"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "accountNumber": {
+                      "type": "string"
+                    },
+                    "allowStopPayment": {
+                      "type": "boolean"
+                    },
+                    "allowOrderCheques": {
+                      "type": "boolean"
+                    },
+                    "allowTraceCheques": {
+                      "type": "boolean"
+                    },
+                    "allowDownloadDetails": {
+                      "type": "boolean"
+                    },
+                    "allowViewEStatements": {
+                      "type": "boolean"
+                    },
+                    "allowServiceChargeInquiry": {
+                      "type": "boolean"
+                    },
+                    "allowOrderForeignCurrency": {
+                      "type": "boolean"
+                    },
+                    "allowChangeStatementOption": {
+                      "type": "boolean"
+                    },
+                    "allowBillPaymentsMakePaymentAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowInteracETransfersSendMoneyAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowInteracETransfersReceiveMoneyAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowWesternUnionMoneyTransfersSendMoneyAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowCRADirectDepositAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowFundTransferPreauthorizedPaymentAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowTransfersMakeTransferAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowTransfersMakeTransferAsFromAccount": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "accountNumber",
+                    "allowStopPayment",
+                    "allowOrderCheques",
+                    "allowTraceCheques",
+                    "allowDownloadDetails",
+                    "allowViewEStatements",
+                    "allowServiceChargeInquiry",
+                    "allowOrderForeignCurrency",
+                    "allowChangeStatementOption",
+                    "allowBillPaymentsMakePaymentAsFromAccount",
+                    "allowInteracETransfersSendMoneyAsFromAccount",
+                    "allowInteracETransfersReceiveMoneyAsToAccount",
+                    "allowWesternUnionMoneyTransfersSendMoneyAsFromAccount",
+                    "allowCRADirectDepositAsToAccount",
+                    "allowFundTransferPreauthorizedPaymentAsFromAccount",
+                    "allowTransfersMakeTransferAsToAccount",
+                    "allowTransfersMakeTransferAsFromAccount"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "accountNumber": {
+                      "type": "string"
+                    },
+                    "allowStopPayment": {
+                      "type": "boolean"
+                    },
+                    "allowOrderCheques": {
+                      "type": "boolean"
+                    },
+                    "allowTraceCheques": {
+                      "type": "boolean"
+                    },
+                    "allowDownloadDetails": {
+                      "type": "boolean"
+                    },
+                    "allowViewEStatements": {
+                      "type": "boolean"
+                    },
+                    "allowServiceChargeInquiry": {
+                      "type": "boolean"
+                    },
+                    "allowOrderForeignCurrency": {
+                      "type": "boolean"
+                    },
+                    "allowChangeStatementOption": {
+                      "type": "boolean"
+                    },
+                    "allowBillPaymentsMakePaymentAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowInteracETransfersSendMoneyAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowInteracETransfersReceiveMoneyAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowWesternUnionMoneyTransfersSendMoneyAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowCRADirectDepositAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowFundTransferPreauthorizedPaymentAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowTransfersMakeTransferAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowTransfersMakeTransferAsFromAccount": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "accountNumber",
+                    "allowStopPayment",
+                    "allowOrderCheques",
+                    "allowTraceCheques",
+                    "allowDownloadDetails",
+                    "allowViewEStatements",
+                    "allowServiceChargeInquiry",
+                    "allowOrderForeignCurrency",
+                    "allowChangeStatementOption",
+                    "allowBillPaymentsMakePaymentAsFromAccount",
+                    "allowInteracETransfersSendMoneyAsFromAccount",
+                    "allowInteracETransfersReceiveMoneyAsToAccount",
+                    "allowWesternUnionMoneyTransfersSendMoneyAsFromAccount",
+                    "allowCRADirectDepositAsToAccount",
+                    "allowFundTransferPreauthorizedPaymentAsFromAccount",
+                    "allowTransfersMakeTransferAsToAccount",
+                    "allowTransfersMakeTransferAsFromAccount"
+                  ]
+                }
+              ]
+            },
+            "loanAccounts": {
+              "type": "array",
+              "items": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "accountNumber": {
+                      "type": "string"
+                    },
+                    "allowViewEStatements": {
+                      "type": "boolean"
+                    },
+                    "allowDownloadDetails": {
+                      "type": "boolean"
+                    },
+                    "allowChangeStatementOption": {
+                      "type": "boolean"
+                    },
+                    "allowBillPaymentsMakePaymentAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowInteracETransfersSendMoneyAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowInteracETransfersReceiveMoneyAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowTransfersMakeTransferAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowTransfersMakeTransferAsFromAccount": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "accountNumber",
+                    "allowViewEStatements",
+                    "allowDownloadDetails",
+                    "allowChangeStatementOption",
+                    "allowBillPaymentsMakePaymentAsFromAccount",
+                    "allowInteracETransfersSendMoneyAsFromAccount",
+                    "allowInteracETransfersReceiveMoneyAsToAccount",
+                    "allowTransfersMakeTransferAsToAccount",
+                    "allowTransfersMakeTransferAsFromAccount"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "accountNumber": {
+                      "type": "string"
+                    },
+                    "allowViewEStatements": {
+                      "type": "boolean"
+                    },
+                    "allowDownloadDetails": {
+                      "type": "boolean"
+                    },
+                    "allowChangeStatementOption": {
+                      "type": "boolean"
+                    },
+                    "allowBillPaymentsMakePaymentAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowInteracETransfersSendMoneyAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowInteracETransfersReceiveMoneyAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowTransfersMakeTransferAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowTransfersMakeTransferAsFromAccount": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "accountNumber",
+                    "allowViewEStatements",
+                    "allowDownloadDetails",
+                    "allowChangeStatementOption",
+                    "allowBillPaymentsMakePaymentAsFromAccount",
+                    "allowInteracETransfersSendMoneyAsFromAccount",
+                    "allowInteracETransfersReceiveMoneyAsToAccount",
+                    "allowTransfersMakeTransferAsToAccount",
+                    "allowTransfersMakeTransferAsFromAccount"
+                  ]
+                }
+              ]
+            },
+            "creditCardAccounts": {
+              "type": "array",
+              "items": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "accountNumber": {
+                      "type": "string"
+                    },
+                    "allowResetPin": {
+                      "type": "boolean"
+                    },
+                    "allowManageCard": {
+                      "type": "boolean"
+                    },
+                    "allowPowerSwitch": {
+                      "type": "boolean"
+                    },
+                    "allowFundTransfer": {
+                      "type": "boolean"
+                    },
+                    "allowDisputeCharge": {
+                      "type": "boolean"
+                    },
+                    "allowManageMyAccount": {
+                      "type": "boolean"
+                    },
+                    "allowViewEStatements": {
+                      "type": "boolean"
+                    },
+                    "allowDownloadDetails": {
+                      "type": "boolean"
+                    },
+                    "allowChangeCreditLimit": {
+                      "type": "boolean"
+                    },
+                    "allowRequestStatementCopy": {
+                      "type": "boolean"
+                    },
+                    "allowChangeStatementOption": {
+                      "type": "boolean"
+                    },
+                    "allowRequestAdditionalCardHolderName": {
+                      "type": "boolean"
+                    },
+                    "allowBillPaymentsMakePaymentAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowInteracETransfersSendMoneyAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowInteracETransfersReceiveMoneyAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowTransfersMakeTransferAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowTransfersMakeTransferAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowManageMyAccountCancelEmployeeCard": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "accountNumber",
+                    "allowResetPin",
+                    "allowManageCard",
+                    "allowPowerSwitch",
+                    "allowFundTransfer",
+                    "allowDisputeCharge",
+                    "allowManageMyAccount",
+                    "allowViewEStatements",
+                    "allowDownloadDetails",
+                    "allowChangeCreditLimit",
+                    "allowRequestStatementCopy",
+                    "allowChangeStatementOption",
+                    "allowRequestAdditionalCardHolderName",
+                    "allowBillPaymentsMakePaymentAsFromAccount",
+                    "allowInteracETransfersSendMoneyAsFromAccount",
+                    "allowInteracETransfersReceiveMoneyAsToAccount",
+                    "allowTransfersMakeTransferAsToAccount",
+                    "allowTransfersMakeTransferAsFromAccount",
+                    "allowManageMyAccountCancelEmployeeCard"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "accountNumber": {
+                      "type": "string"
+                    },
+                    "allowResetPin": {
+                      "type": "boolean"
+                    },
+                    "allowManageCard": {
+                      "type": "boolean"
+                    },
+                    "allowPowerSwitch": {
+                      "type": "boolean"
+                    },
+                    "allowFundTransfer": {
+                      "type": "boolean"
+                    },
+                    "allowDisputeCharge": {
+                      "type": "boolean"
+                    },
+                    "allowManageMyAccount": {
+                      "type": "boolean"
+                    },
+                    "allowViewEStatements": {
+                      "type": "boolean"
+                    },
+                    "allowDownloadDetails": {
+                      "type": "boolean"
+                    },
+                    "allowChangeCreditLimit": {
+                      "type": "boolean"
+                    },
+                    "allowRequestStatementCopy": {
+                      "type": "boolean"
+                    },
+                    "allowChangeStatementOption": {
+                      "type": "boolean"
+                    },
+                    "allowRequestAdditionalCardHolderName": {
+                      "type": "boolean"
+                    },
+                    "allowBillPaymentsMakePaymentAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowInteracETransfersSendMoneyAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowInteracETransfersReceiveMoneyAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowTransfersMakeTransferAsToAccount": {
+                      "type": "boolean"
+                    },
+                    "allowTransfersMakeTransferAsFromAccount": {
+                      "type": "boolean"
+                    },
+                    "allowManageMyAccountCancelEmployeeCard": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "accountNumber",
+                    "allowResetPin",
+                    "allowManageCard",
+                    "allowPowerSwitch",
+                    "allowFundTransfer",
+                    "allowDisputeCharge",
+                    "allowManageMyAccount",
+                    "allowViewEStatements",
+                    "allowDownloadDetails",
+                    "allowChangeCreditLimit",
+                    "allowRequestStatementCopy",
+                    "allowChangeStatementOption",
+                    "allowRequestAdditionalCardHolderName",
+                    "allowBillPaymentsMakePaymentAsFromAccount",
+                    "allowInteracETransfersSendMoneyAsFromAccount",
+                    "allowInteracETransfersReceiveMoneyAsToAccount",
+                    "allowTransfersMakeTransferAsToAccount",
+                    "allowTransfersMakeTransferAsFromAccount",
+                    "allowManageMyAccountCancelEmployeeCard"
+                  ]
+                }
+              ]
+            }
+          },
+          "required": [
+            "bankAccounts",
+            "loanAccounts",
+            "creditCardAccounts"
+          ]
+        }
+      },
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ]
+    }
+  },
+  "required": [
+    "EntitlementsRs"
+  ]
+}

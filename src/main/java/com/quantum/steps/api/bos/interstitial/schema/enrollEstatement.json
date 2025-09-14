@@ -1,0 +1,131 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1617724458.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "EnrollEstatementRs"
+  ],
+  "properties": {
+    "EnrollEstatementRs": {
+      "$id": "#root/EnrollEstatementRs",
+      "title": "Enrollestatementrs",
+      "type": "object",
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ],
+      "properties": {
+        "HdrRs": {
+          "$id": "#root/EnrollEstatementRs/HdrRs",
+          "title": "Hdrrs",
+          "type": "object",
+          "required": [
+            "callStatus",
+            "hostName",
+            "serverDate",
+            "rqUID",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ],
+          "properties": {
+            "callStatus": {
+              "$id": "#root/EnrollEstatementRs/HdrRs/callStatus",
+              "title": "Callstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "hostName": {
+              "$id": "#root/EnrollEstatementRs/HdrRs/hostName",
+              "title": "Hostname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "serverDate": {
+              "$id": "#root/EnrollEstatementRs/HdrRs/serverDate",
+              "title": "Serverdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "rqUID": {
+              "$id": "#root/EnrollEstatementRs/HdrRs/rqUID",
+              "title": "Rquid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceToken": {
+              "$id": "#root/EnrollEstatementRs/HdrRs/mfaDeviceToken",
+              "title": "Mfadevicetoken",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceTokenExpire": {
+              "$id": "#root/EnrollEstatementRs/HdrRs/mfaDeviceTokenExpire",
+              "title": "Mfadevicetokenexpire",
+              "type": "integer",
+              "examples": [
+                0
+              ],
+              "default": 0
+            }
+          }
+        }
+      ,
+        "BodyRs": {
+          "$id": "#root/EnrollEstatementRs/BodyRs",
+          "title": "Bodyrs",
+          "type": "object",
+          "required": [
+            "magicId",
+            "referenceNumber"
+          ],
+          "properties": {
+            "magicId": {
+              "$id": "#root/EnrollEstatementRs/BodyRs/magicId",
+              "title": "Magicid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "referenceNumber": {
+              "$id": "#root/EnrollEstatementRs/BodyRs/referenceNumber",
+              "title": "Referencenumber",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}

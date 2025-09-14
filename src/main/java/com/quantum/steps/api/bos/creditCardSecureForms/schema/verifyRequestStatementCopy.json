@@ -1,0 +1,203 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1617749034.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "VerifyRequestStatementCopyRs"
+  ],
+  "properties": {
+    "VerifyRequestStatementCopyRs": {
+      "$id": "#root/VerifyRequestStatementCopyRs",
+      "title": "Verifyrequeststatementcopyrs",
+      "type": "object",
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ],
+      "properties": {
+        "HdrRs": {
+          "$id": "#root/VerifyRequestStatementCopyRs/HdrRs",
+          "title": "Hdrrs",
+          "type": "object",
+          "required": [
+            "callStatus",
+            "hostName",
+            "serverDate",
+            "rqUID",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ],
+          "properties": {
+            "callStatus": {
+              "$id": "#root/VerifyRequestStatementCopyRs/HdrRs/callStatus",
+              "title": "Callstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "hostName": {
+              "$id": "#root/VerifyRequestStatementCopyRs/HdrRs/hostName",
+              "title": "Hostname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "serverDate": {
+              "$id": "#root/VerifyRequestStatementCopyRs/HdrRs/serverDate",
+              "title": "Serverdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "rqUID": {
+              "$id": "#root/VerifyRequestStatementCopyRs/HdrRs/rqUID",
+              "title": "Rquid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceToken": {
+              "$id": "#root/VerifyRequestStatementCopyRs/HdrRs/mfaDeviceToken",
+              "title": "Mfadevicetoken",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceTokenExpire": {
+              "$id": "#root/VerifyRequestStatementCopyRs/HdrRs/mfaDeviceTokenExpire",
+              "title": "Mfadevicetokenexpire",
+              "type": "integer",
+              "examples": [
+                0
+              ],
+              "default": 0
+            }
+          }
+        }
+      ,
+        "BodyRs": {
+          "$id": "#root/VerifyRequestStatementCopyRs/BodyRs",
+          "title": "Bodyrs",
+          "type": "object",
+          "required": [
+            "cardNumber",
+            "feeAmount",
+            "type",
+            "statementDates",
+            "addressType",
+            "address"
+          ],
+          "properties": {
+            "cardNumber": {
+              "$id": "#root/VerifyRequestStatementCopyRs/BodyRs/cardNumber",
+              "title": "Cardnumber",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "5524890000070383"
+              ],
+              "pattern": "^.*$"
+            },
+            "feeAmount": {
+              "$id": "#root/VerifyRequestStatementCopyRs/BodyRs/feeAmount",
+              "title": "Feeamount",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "10"
+              ],
+              "pattern": "^.*$"
+            },
+            "type": {
+              "$id": "#root/VerifyRequestStatementCopyRs/BodyRs/type",
+              "title": "Type",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "INDIVIDUAL"
+              ],
+              "pattern": "^.*$"
+            },
+            "statementDates": {
+              "$id": "#root/VerifyRequestStatementCopyRs/BodyRs/statementDates",
+              "title": "Statementdates",
+              "type": "array",
+              "default": [],
+              "items":{
+                "$id": "#root/VerifyRequestStatementCopyRs/BodyRs/statementDates/items",
+                "title": "Items",
+                "type": "object",
+                "required": [
+                  "year",
+                  "month"
+                ],
+                "properties": {
+                  "year": {
+                    "$id": "#root/VerifyRequestStatementCopyRs/BodyRs/statementDates/items/year",
+                    "title": "Year",
+                    "type": "integer",
+                    "default": "",
+                    "examples": [
+                      2020
+                    ],
+                    "pattern": "^.*$"
+                  },
+                  "month": {
+                    "$id": "#root/VerifyRequestStatementCopyRs/BodyRs/statementDates/items/month",
+                    "title": "Month",
+                    "type": "integer",
+                    "default": "",
+                    "examples": [
+                      12
+                    ],
+                    "pattern": "^.*$"
+                  }
+                }
+              }
+
+            },
+            "addressType": {
+              "$id": "#root/VerifyRequestStatementCopyRs/BodyRs/addressType",
+              "title": "Addresstype",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "HOME"
+              ],
+              "pattern": "^.*$"
+            },
+            "address": {
+              "$id": "#root/VerifyRequestStatementCopyRs/BodyRs/address",
+              "title": "Address",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "100 King St W, Toronto, ON M5X 1A3"
+              ],
+              "pattern": "^.*$"
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}

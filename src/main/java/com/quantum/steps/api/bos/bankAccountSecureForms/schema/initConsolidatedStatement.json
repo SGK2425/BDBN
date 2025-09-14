@@ -1,0 +1,148 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1617212592.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "InitConsolidateStatementRs"
+  ],
+  "properties": {
+    "InitConsolidateStatementRs": {
+      "$id": "#root/InitConsolidateStatementRs",
+      "title": "Initconsolidatestatementrs",
+      "type": "object",
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ],
+      "properties": {
+        "HdrRs": {
+          "$id": "#root/InitConsolidateStatementRs/HdrRs",
+          "title": "Hdrrs",
+          "type": "object",
+          "required": [
+            "callStatus",
+            "hostName",
+            "rqUID",
+            "serverDate",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ],
+          "properties": {
+            "callStatus": {
+              "$id": "#root/InitConsolidateStatementRs/HdrRs/callStatus",
+              "title": "Callstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Success"
+              ],
+              "pattern": "^.*$"
+            },
+            "hostName": {
+              "$id": "#root/InitConsolidateStatementRs/HdrRs/hostName",
+              "title": "Hostname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "OLBAPP"
+              ],
+              "pattern": "^.*$"
+            },
+            "rqUID": {
+              "$id": "#root/InitConsolidateStatementRs/HdrRs/rqUID",
+              "title": "Rquid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "53AA529C5630"
+              ],
+              "pattern": "^.*$"
+            },
+            "serverDate": {
+              "$id": "#root/InitConsolidateStatementRs/HdrRs/serverDate",
+              "title": "Serverdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "2021-03-31T13:41:02.673"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceToken": {
+              "$id": "#root/InitConsolidateStatementRs/HdrRs/mfaDeviceToken",
+              "title": "Mfadevicetoken",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "PMV6GYcZzgbT2o0mJGVr%2BXw8XWBfS8lf5L73jQepomE5vzMe3Lt3teQtN%2B2TL9e8WUpbcijM1PCwcq11giWqkjhIN%2FCw%3D%3D"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceTokenExpire": {
+              "$id": "#root/InitConsolidateStatementRs/HdrRs/mfaDeviceTokenExpire",
+              "title": "Mfadevicetokenexpire",
+              "type": "integer",
+              "examples": [
+                365
+              ],
+              "default": 0
+            }
+          }
+        }
+      ,
+        "BodyRs": {
+          "$id": "#root/InitConsolidateStatementRs/BodyRs",
+          "title": "Bodyrs",
+          "type": "object",
+          "required": [
+            "accountList"
+          ],
+          "properties": {
+            "accountList": {
+              "$id": "#root/InitConsolidateStatementRs/BodyRs/accountList",
+              "title": "Accountlist",
+              "type": "array",
+              "default": [],
+              "items":{
+                "$id": "#root/InitConsolidateStatementRs/BodyRs/accountList/items",
+                "title": "Items",
+                "type": "object",
+                "required": [
+                  "accountName",
+                  "accountNumber"
+                ],
+                "properties": {
+                  "accountName": {
+                    "$id": "#root/InitConsolidateStatementRs/BodyRs/accountList/items/accountName",
+                    "title": "Accountname",
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "Chequing"
+                    ],
+                    "pattern": "^.*$"
+                  },
+                  "accountNumber": {
+                    "$id": "#root/InitConsolidateStatementRs/BodyRs/accountList/items/accountNumber",
+                    "title": "Accountnumber",
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "0335 8007-366"
+                    ],
+                    "pattern": "^.*$"
+                  }
+                }
+              }
+
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}

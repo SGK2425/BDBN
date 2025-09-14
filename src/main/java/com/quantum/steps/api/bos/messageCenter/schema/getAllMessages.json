@@ -1,0 +1,181 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "GetAllMessagesRs": {
+      "type": "object",
+      "properties": {
+        "HdrRs": {
+          "type": "object",
+          "properties": {
+            "callStatus": {
+              "type": "string"
+            },
+            "hostName": {
+              "type": "string"
+            },
+            "serverDate": {
+              "type": "string"
+            },
+            "rqUID": {
+              "type": "string"
+            },
+            "mfaDeviceToken": {
+              "type": "string"
+            },
+            "mfaDeviceTokenExpire": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "callStatus",
+            "hostName",
+            "serverDate",
+            "rqUID",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ]
+        },
+        "BodyRs": {
+          "type": "object",
+          "properties": {
+            "messages": {
+              "type": "array",
+              "items": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "leadCode": {
+                      "type": "string"
+                    },
+                    "leadType": {
+                      "type": "string"
+                    },
+                    "loginType": {
+                      "type": "string"
+                    },
+                    "trackingID": {
+                      "type": "string"
+                    },
+                    "startDate": {
+                      "type": "string"
+                    },
+                    "endDate": {
+                      "type": "string"
+                    },
+                    "sourceURL": {
+                      "type": "string"
+                    },
+                    "magicId": {
+                      "type": "string"
+                    },
+                    "messageId": {
+                      "type": "string"
+                    },
+                    "messageType": {
+                      "type": "string"
+                    },
+                    "messageTypeCode": {
+                      "type": "string"
+                    },
+                    "messageStatus": {
+                      "type": "string"
+                    },
+                    "messageViewStatus": {
+                      "type": "string"
+                    },
+                    "shortEnglishSubject": {
+                      "type": "string"
+                    },
+                    "shortFrenchSubject": {
+                      "type": "string"
+                    },
+                    "longEnglishSubject": {
+                      "type": "string"
+                    },
+                    "longFrenchSubject": {
+                      "type": "string"
+                    },
+                    "longEnglishSubjectFormatted": {
+                      "type": "string"
+                    },
+                    "longFrenchSubjectFormatted": {
+                      "type": "string"
+                    },
+                    "englishTargetUrl": {
+                      "type": "string"
+                    },
+                    "frenchTargetUrl": {
+                      "type": "string"
+                    },
+                    "englishDynamicMessage": {
+                      "type": "string"
+                    },
+                    "frenchDynamicMessage": {
+                      "type": "string"
+                    },
+                    "messageActionPath": {
+                      "type": "string"
+                    },
+                    "messageDetailsActionPath": {
+                      "type": "string"
+                    },
+                    "request": {
+                      "type": "string"
+                    },
+                    "response": {
+                      "type": "string"
+                    },
+                    "expiryDate": {
+                      "type": "string"
+                    },
+                    "msgInboxSubject": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "leadType",
+                    "trackingID",
+                    "startDate",
+                    "magicId",
+                    "messageId",
+                    "messageType",
+                    "messageTypeCode",
+                    "messageStatus",
+                    "messageViewStatus",
+                    "shortEnglishSubject",
+                    "shortFrenchSubject",
+                    "longEnglishSubject",
+                    "longFrenchSubject",
+                    "longEnglishSubjectFormatted",
+                    "longFrenchSubjectFormatted",
+                    "englishTargetUrl",
+                    "frenchTargetUrl",
+                    "englishDynamicMessage",
+                    "frenchDynamicMessage",
+                    "messageActionPath",
+                    "messageDetailsActionPath",
+                    "request",
+                    "response",
+                    "expiryDate",
+                    "msgInboxSubject"
+                  ]
+                }
+              ]
+            }
+          },
+          "required": [
+            "messages"
+          ]
+        }
+      },
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ]
+    }
+  },
+  "required": [
+    "GetAllMessagesRs"
+  ]
+}

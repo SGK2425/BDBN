@@ -1,0 +1,126 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1617292656.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "InvestigateBillPaymentRs"
+  ],
+  "properties": {
+    "InvestigateBillPaymentRs": {
+      "$id": "#root/InvestigateBillPaymentRs",
+      "title": "Investigatebillpaymentrs",
+      "type": "object",
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ],
+      "properties": {
+        "HdrRs": {
+          "$id": "#root/InvestigateBillPaymentRs/HdrRs",
+          "title": "Hdrrs",
+          "type": "object",
+          "required": [
+            "callStatus",
+            "hostName",
+            "serverDate",
+            "rqUID",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ],
+          "properties": {
+            "callStatus": {
+              "$id": "#root/InvestigateBillPaymentRs/HdrRs/callStatus",
+              "title": "Callstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "hostName": {
+              "$id": "#root/InvestigateBillPaymentRs/HdrRs/hostName",
+              "title": "Hostname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "serverDate": {
+              "$id": "#root/InvestigateBillPaymentRs/HdrRs/serverDate",
+              "title": "Serverdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "rqUID": {
+              "$id": "#root/InvestigateBillPaymentRs/HdrRs/rqUID",
+              "title": "Rquid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceToken": {
+              "$id": "#root/InvestigateBillPaymentRs/HdrRs/mfaDeviceToken",
+              "title": "Mfadevicetoken",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceTokenExpire": {
+              "$id": "#root/InvestigateBillPaymentRs/HdrRs/mfaDeviceTokenExpire",
+              "title": "Mfadevicetokenexpire",
+              "type": "integer",
+              "examples": [
+                0
+              ],
+              "default": 0
+            }
+          }
+        }
+      ,
+        "BodyRs": {
+          "$id": "#root/InvestigateBillPaymentRs/BodyRs",
+          "title": "Bodyrs",
+          "type": "object",
+          "required": [
+            "errorList"
+          ],
+          "properties": {
+            "errorList": {
+              "$id": "#root/InvestigateBillPaymentRs/BodyRs/errorList",
+              "title": "Errorlist",
+              "type": "array",
+              "default": [],
+              "items":{
+                "$id": "#root/InvestigateBillPaymentRs/BodyRs/errorList/items",
+                "title": "Items",
+                "type": "object",
+                "required": [
+                ],
+                "properties": {
+                }
+              }
+
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}

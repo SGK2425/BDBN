@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <soapenv:Body>
+        <p641:createUser xmlns:p641="http://ws.csd.rsa.com">
+            <p641:request>
+                <p641:actionTypeList>
+                    <p641:genericActionTypes>SET_USER_STATUS</p641:genericActionTypes>
+                </p641:actionTypeList>
+                <p641:deviceRequest>
+                    <p641:devicePrint></p641:devicePrint>
+                    <p641:deviceTokenCookie></p641:deviceTokenCookie>
+                    <p641:httpAccept></p641:httpAccept>
+                    <p641:httpAcceptLanguage></p641:httpAcceptLanguage>
+                    <p641:ipAddress>213.244.138.4</p641:ipAddress>
+                    <p641:userAgent></p641:userAgent>
+                </p641:deviceRequest>
+                <p641:identificationData>
+                    <p641:groupName>RETAIL</p641:groupName>
+                    <p641:orgName>{CARD_TYPE}</p641:orgName>
+                    <p641:userLanguage>en</p641:userLanguage>
+                    <p641:userName>{CARD_NUMBER}</p641:userName>
+                    <p641:userStatus>{STATUS}</p641:userStatus>
+                    <p641:userType>PERSISTENT</p641:userType>
+                </p641:identificationData>
+                <p641:messageHeader>
+                    <p641:apiType>DIRECT_SOAP_API</p641:apiType>
+                    <p641:requestType>CREATEUSER</p641:requestType>
+                    <p641:version>7.0</p641:version>
+                </p641:messageHeader>
+                <p641:securityHeader>
+                    <p641:callerCredential>password1!</p641:callerCredential>
+                    <p641:callerId>callerId</p641:callerId>
+                    <p641:method>PASSWORD</p641:method>
+                </p641:securityHeader>
+                <p641:runRiskType>NONE</p641:runRiskType>
+            </p641:request>
+        </p641:createUser>
+    </soapenv:Body>
+</soapenv:Envelope>

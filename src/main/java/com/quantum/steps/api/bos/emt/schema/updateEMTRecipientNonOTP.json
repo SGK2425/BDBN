@@ -1,0 +1,72 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "UpdateEMTRecipientNonOTPRs": {
+      "type": "object",
+      "properties": {
+        "HdrRs": {
+          "type": "object",
+          "properties": {
+            "callStatus": {
+              "type": "string"
+            },
+            "hostName": {
+              "type": "string"
+            },
+            "rqUID": {
+              "type": "string"
+            },
+            "serverDate": {
+              "type": "string"
+            },
+            "mfaDeviceToken": {
+              "type": "string"
+            },
+            "mfaDeviceTokenExpire": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "callStatus",
+            "hostName",
+            "rqUID",
+            "serverDate",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ]
+        },
+        "BodyRs": {
+          "type": "object",
+          "properties": {
+            "recipientId": {
+              "type": "string"
+            },
+            "recipientEmail": {
+              "type": "string"
+            },
+            "recipientLang": {
+              "type": "string"
+            },
+            "recipientName": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "recipientId",
+            "recipientEmail",
+            "recipientLang",
+            "recipientName"
+          ]
+        }
+      },
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ]
+    }
+  },
+  "required": [
+    "UpdateEMTRecipientNonOTPRs"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "PurchaseGICRs": {
+      "type": "object",
+      "properties": {
+        "HdrRs": {
+          "type": "object",
+          "properties": {
+            "callStatus": {
+              "type": "string"
+            },
+            "hostName": {
+              "type": "string"
+            },
+            "rqUID": {
+              "type": "string"
+            },
+            "serverDate": {
+              "type": "string"
+            },
+            "mfaDeviceToken": {
+              "type": "string"
+            },
+            "mfaDeviceTokenExpire": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "callStatus",
+            "hostName",
+            "rqUID",
+            "serverDate",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ]
+        },
+        "BodyRs": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "address": {
+              "type": "string"
+            },
+            "city": {
+              "type": "string"
+            },
+            "province": {
+              "type": "string"
+            },
+            "postalCode": {
+              "type": "string"
+            },
+            "homePhone": {
+              "type": "string"
+            },
+            "businessPhone": {
+              "type": "string"
+            },
+            "sin": {
+              "type": "string"
+            },
+            "dob": {
+              "type": "string"
+            },
+            "occupation": {
+              "type": "string"
+            },
+            "occupationDescription": {
+              "type": "string"
+            },
+            "employmentStatus": {
+              "type": "string"
+            },
+            "accountToDebit": {
+              "type": "string"
+            },
+            "contributeInExistingAccount": {
+              "type": "string"
+            },
+            "existingAccountNumber": {
+              "type": "string"
+            },
+            "coOwner": {
+              "type": "string"
+            },
+            "coOwnerFirstName": {
+              "type": "string"
+            },
+            "coOwnerLastName": {
+              "type": "string"
+            },
+            "coOwnerDob": {
+              "type": "string"
+            },
+            "coOwnerSin": {
+              "type": "string"
+            },
+            "product": {
+              "type": "string"
+            },
+            "term": {
+              "type": "string"
+            },
+            "frequency": {
+              "type": "string"
+            },
+            "contribution": {
+              "type": "string"
+            },
+            "contributionOption": {
+              "type": "string"
+            },
+            "renewal": {
+              "type": "string"
+            },
+            "airMilesNumber": {
+              "type": "string"
+            },
+            "rates": {
+              "type": "array",
+              "items": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "validated": {
+              "type": "boolean"
+            },
+            "referenceNumber": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "name",
+            "address",
+            "city",
+            "province",
+            "postalCode",
+            "homePhone",
+            "businessPhone",
+            "sin",
+            "dob",
+            "occupation",
+            "occupationDescription",
+            "employmentStatus",
+            "accountToDebit",
+            "contributeInExistingAccount",
+            "existingAccountNumber",
+            "coOwner",
+            "coOwnerFirstName",
+            "coOwnerLastName",
+            "coOwnerDob",
+            "coOwnerSin",
+            "product",
+            "term",
+            "frequency",
+            "contribution",
+            "contributionOption",
+            "renewal",
+            "airMilesNumber",
+            "rates",
+            "validated",
+            "referenceNumber"
+          ]
+        }
+      },
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ]
+    }
+  },
+  "required": [
+    "PurchaseGICRs"
+  ]
+}

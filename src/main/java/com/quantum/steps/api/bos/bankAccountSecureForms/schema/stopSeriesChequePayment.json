@@ -1,0 +1,197 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1617639863.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "StopSeriesChequePaymentRs"
+  ],
+  "properties": {
+    "StopSeriesChequePaymentRs": {
+      "$id": "#root/StopSeriesChequePaymentRs",
+      "title": "Stopserieschequepaymentrs",
+      "type": "object",
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ],
+      "properties": {
+        "HdrRs": {
+          "$id": "#root/StopSeriesChequePaymentRs/HdrRs",
+          "title": "Hdrrs",
+          "type": "object",
+          "required": [
+            "callStatus",
+            "hostName",
+            "serverDate",
+            "rqUID",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ],
+          "properties": {
+            "callStatus": {
+              "$id": "#root/StopSeriesChequePaymentRs/HdrRs/callStatus",
+              "title": "Callstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "hostName": {
+              "$id": "#root/StopSeriesChequePaymentRs/HdrRs/hostName",
+              "title": "Hostname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "serverDate": {
+              "$id": "#root/StopSeriesChequePaymentRs/HdrRs/serverDate",
+              "title": "Serverdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "rqUID": {
+              "$id": "#root/StopSeriesChequePaymentRs/HdrRs/rqUID",
+              "title": "Rquid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceToken": {
+              "$id": "#root/StopSeriesChequePaymentRs/HdrRs/mfaDeviceToken",
+              "title": "Mfadevicetoken",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceTokenExpire": {
+              "$id": "#root/StopSeriesChequePaymentRs/HdrRs/mfaDeviceTokenExpire",
+              "title": "Mfadevicetokenexpire",
+              "type": "integer",
+              "examples": [
+                0
+              ],
+              "default": 0
+            }
+          }
+        }
+      ,
+        "BodyRs": {
+          "$id": "#root/StopSeriesChequePaymentRs/BodyRs",
+          "title": "Bodyrs",
+          "type": "object",
+          "required": [
+            "chequeFromNumber",
+            "chequeToNumber",
+            "seriesAmount",
+            "seriesPayeeName",
+            "account",
+            "referenceNumber"
+          ],
+          "properties": {
+            "chequeFromNumber": {
+              "$id": "#root/StopSeriesChequePaymentRs/BodyRs/chequeFromNumber",
+              "title": "Chequefromnumber",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "1"
+              ],
+              "pattern": "^.*$"
+            },
+            "chequeToNumber": {
+              "$id": "#root/StopSeriesChequePaymentRs/BodyRs/chequeToNumber",
+              "title": "Chequetonumber",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "10"
+              ],
+              "pattern": "^.*$"
+            },
+            "seriesAmount": {
+              "$id": "#root/StopSeriesChequePaymentRs/BodyRs/seriesAmount",
+              "title": "Seriesamount",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "300.0"
+              ],
+              "pattern": "^.*$"
+            },
+            "seriesPayeeName": {
+              "$id": "#root/StopSeriesChequePaymentRs/BodyRs/seriesPayeeName",
+              "title": "Seriespayeename",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Bank of Montreal"
+              ],
+              "pattern": "^.*$"
+            },
+            "account": {
+              "$id": "#root/StopSeriesChequePaymentRs/BodyRs/account",
+              "title": "Account",
+              "type": "object",
+              "required": [
+                "accountName",
+                "accountNumber"
+              ],
+              "properties": {
+                "accountName": {
+                  "$id": "#root/StopSeriesChequePaymentRs/BodyRs/account/accountName",
+                  "title": "Accountname",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "Chequing"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "accountNumber": {
+                  "$id": "#root/StopSeriesChequePaymentRs/BodyRs/account/accountNumber",
+                  "title": "Accountnumber",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "0239 3996-687"
+                  ],
+                  "pattern": "^.*$"
+                }
+              }
+            }
+          ,
+            "referenceNumber": {
+              "$id": "#root/StopSeriesChequePaymentRs/BodyRs/referenceNumber",
+              "title": "Referencenumber",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}

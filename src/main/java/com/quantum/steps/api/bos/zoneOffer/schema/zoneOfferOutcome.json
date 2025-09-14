@@ -1,0 +1,1326 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1617886823.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "OfferOutcomeRs"
+  ],
+  "properties": {
+    "OfferOutcomeRs": {
+      "$id": "#root/OfferOutcomeRs",
+      "title": "Offeroutcomers",
+      "type": "object",
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ],
+      "properties": {
+        "HdrRs": {
+          "$id": "#root/OfferOutcomeRs/HdrRs",
+          "title": "Hdrrs",
+          "type": "object",
+          "required": [
+            "callStatus",
+            "hostName",
+            "serverDate",
+            "rqUID",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ],
+          "properties": {
+            "callStatus": {
+              "$id": "#root/OfferOutcomeRs/HdrRs/callStatus",
+              "title": "Callstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "hostName": {
+              "$id": "#root/OfferOutcomeRs/HdrRs/hostName",
+              "title": "Hostname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "serverDate": {
+              "$id": "#root/OfferOutcomeRs/HdrRs/serverDate",
+              "title": "Serverdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "rqUID": {
+              "$id": "#root/OfferOutcomeRs/HdrRs/rqUID",
+              "title": "Rquid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceToken": {
+              "$id": "#root/OfferOutcomeRs/HdrRs/mfaDeviceToken",
+              "title": "Mfadevicetoken",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceTokenExpire": {
+              "$id": "#root/OfferOutcomeRs/HdrRs/mfaDeviceTokenExpire",
+              "title": "Mfadevicetokenexpire",
+              "type": "integer",
+              "examples": [
+                0
+              ],
+              "default": 0
+            }
+          }
+        }
+      ,
+        "BodyRs": {
+          "$id": "#root/OfferOutcomeRs/BodyRs",
+          "title": "Bodyrs",
+          "type": "object",
+          "required": [
+            "edbOfferInfo",
+            "ccOfferInfo",
+            "lendingOfferInfo",
+            "investmentOfferInfo",
+            "contactDetailsOfferInfo",
+            "lang",
+            "loadFlag",
+            "preview",
+            "logContact",
+            "hasCreditCard",
+            "creditCardUrl",
+            "showEDBOffer",
+            "showCCOffer",
+            "showLendingOffer",
+            "showInvestmentOffer",
+            "showContactDetailsOffer"
+          ],
+          "properties": {
+            "edbOfferInfo": {
+              "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo",
+              "title": "Edbofferinfo",
+              "type": "object",
+              "required": [
+                "targetUrl",
+                "sourceHeight",
+                "targetHeight",
+                "magicId",
+                "sourceUrl",
+                "leadCode",
+                "zone",
+                "applied",
+                "rejected",
+                "remindmeLater",
+                "submitted",
+                "referenceNumber",
+                "defaultSourceUrl",
+                "defaultHeight",
+                "additionalInfo",
+                "secureForm",
+                "validApplyOffer"
+              ],
+              "properties": {
+                "targetUrl": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/targetUrl",
+                  "title": "Targeturl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "sourceHeight": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/sourceHeight",
+                  "title": "Sourceheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "targetHeight": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/targetHeight",
+                  "title": "Targetheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "magicId": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/magicId",
+                  "title": "Magicid",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "sourceUrl": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/sourceUrl",
+                  "title": "Sourceurl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "leadCode": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/leadCode",
+                  "title": "Leadcode",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "zone": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/zone",
+                  "title": "Zone",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "applied": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/applied",
+                  "title": "Applied",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "rejected": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/rejected",
+                  "title": "Rejected",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "remindmeLater": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/remindmeLater",
+                  "title": "Remindmelater",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "submitted": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/submitted",
+                  "title": "Submitted",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "referenceNumber": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/referenceNumber",
+                  "title": "Referencenumber",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "defaultSourceUrl": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/defaultSourceUrl",
+                  "title": "Defaultsourceurl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "defaultHeight": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/defaultHeight",
+                  "title": "Defaultheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "additionalInfo": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/additionalInfo",
+                  "title": "Additionalinfo",
+                  "type": "object",
+                  "required": [
+                    "additionalProp1",
+                    "additionalProp2",
+                    "additionalProp3"
+                  ],
+                  "properties": {
+                    "additionalProp1": {
+                      "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/additionalInfo/additionalProp1",
+                      "title": "Additionalprop1",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "string"
+                      ],
+                      "pattern": "^.*$"
+                    },
+                    "additionalProp2": {
+                      "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/additionalInfo/additionalProp2",
+                      "title": "Additionalprop2",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "string"
+                      ],
+                      "pattern": "^.*$"
+                    },
+                    "additionalProp3": {
+                      "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/additionalInfo/additionalProp3",
+                      "title": "Additionalprop3",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "string"
+                      ],
+                      "pattern": "^.*$"
+                    }
+                  }
+                }
+              ,
+                "secureForm": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/secureForm",
+                  "title": "Secureform",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "validApplyOffer": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/edbOfferInfo/validApplyOffer",
+                  "title": "Validapplyoffer",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                }
+              }
+            }
+          ,
+            "ccOfferInfo": {
+              "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo",
+              "title": "Ccofferinfo",
+              "type": "object",
+              "required": [
+                "targetUrl",
+                "sourceHeight",
+                "targetHeight",
+                "magicId",
+                "sourceUrl",
+                "leadCode",
+                "zone",
+                "applied",
+                "rejected",
+                "remindmeLater",
+                "submitted",
+                "referenceNumber",
+                "defaultSourceUrl",
+                "defaultHeight",
+                "additionalInfo",
+                "secureForm",
+                "validApplyOffer"
+              ],
+              "properties": {
+                "targetUrl": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/targetUrl",
+                  "title": "Targeturl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "sourceHeight": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/sourceHeight",
+                  "title": "Sourceheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "targetHeight": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/targetHeight",
+                  "title": "Targetheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "magicId": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/magicId",
+                  "title": "Magicid",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "sourceUrl": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/sourceUrl",
+                  "title": "Sourceurl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "leadCode": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/leadCode",
+                  "title": "Leadcode",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "zone": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/zone",
+                  "title": "Zone",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "applied": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/applied",
+                  "title": "Applied",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "rejected": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/rejected",
+                  "title": "Rejected",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "remindmeLater": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/remindmeLater",
+                  "title": "Remindmelater",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "submitted": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/submitted",
+                  "title": "Submitted",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "referenceNumber": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/referenceNumber",
+                  "title": "Referencenumber",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "defaultSourceUrl": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/defaultSourceUrl",
+                  "title": "Defaultsourceurl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "defaultHeight": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/defaultHeight",
+                  "title": "Defaultheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "additionalInfo": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/additionalInfo",
+                  "title": "Additionalinfo",
+                  "type": "object",
+                  "required": [
+                    "additionalProp1",
+                    "additionalProp2",
+                    "additionalProp3"
+                  ],
+                  "properties": {
+                    "additionalProp1": {
+                      "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/additionalInfo/additionalProp1",
+                      "title": "Additionalprop1",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "string"
+                      ],
+                      "pattern": "^.*$"
+                    },
+                    "additionalProp2": {
+                      "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/additionalInfo/additionalProp2",
+                      "title": "Additionalprop2",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "string"
+                      ],
+                      "pattern": "^.*$"
+                    },
+                    "additionalProp3": {
+                      "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/additionalInfo/additionalProp3",
+                      "title": "Additionalprop3",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "string"
+                      ],
+                      "pattern": "^.*$"
+                    }
+                  }
+                }
+              ,
+                "secureForm": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/secureForm",
+                  "title": "Secureform",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "validApplyOffer": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/ccOfferInfo/validApplyOffer",
+                  "title": "Validapplyoffer",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                }
+              }
+            }
+          ,
+            "lendingOfferInfo": {
+              "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo",
+              "title": "Lendingofferinfo",
+              "type": "object",
+              "required": [
+                "targetUrl",
+                "sourceHeight",
+                "targetHeight",
+                "magicId",
+                "sourceUrl",
+                "leadCode",
+                "zone",
+                "applied",
+                "rejected",
+                "remindmeLater",
+                "submitted",
+                "referenceNumber",
+                "defaultSourceUrl",
+                "defaultHeight",
+                "additionalInfo",
+                "secureForm",
+                "validApplyOffer"
+              ],
+              "properties": {
+                "targetUrl": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/targetUrl",
+                  "title": "Targeturl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "sourceHeight": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/sourceHeight",
+                  "title": "Sourceheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "targetHeight": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/targetHeight",
+                  "title": "Targetheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "magicId": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/magicId",
+                  "title": "Magicid",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "sourceUrl": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/sourceUrl",
+                  "title": "Sourceurl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "leadCode": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/leadCode",
+                  "title": "Leadcode",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "zone": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/zone",
+                  "title": "Zone",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "applied": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/applied",
+                  "title": "Applied",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "rejected": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/rejected",
+                  "title": "Rejected",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "remindmeLater": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/remindmeLater",
+                  "title": "Remindmelater",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "submitted": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/submitted",
+                  "title": "Submitted",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "referenceNumber": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/referenceNumber",
+                  "title": "Referencenumber",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "defaultSourceUrl": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/defaultSourceUrl",
+                  "title": "Defaultsourceurl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "defaultHeight": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/defaultHeight",
+                  "title": "Defaultheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "additionalInfo": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/additionalInfo",
+                  "title": "Additionalinfo",
+                  "type": "object",
+                  "required": [
+                    "additionalProp1",
+                    "additionalProp2",
+                    "additionalProp3"
+                  ],
+                  "properties": {
+                    "additionalProp1": {
+                      "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/additionalInfo/additionalProp1",
+                      "title": "Additionalprop1",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "string"
+                      ],
+                      "pattern": "^.*$"
+                    },
+                    "additionalProp2": {
+                      "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/additionalInfo/additionalProp2",
+                      "title": "Additionalprop2",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "string"
+                      ],
+                      "pattern": "^.*$"
+                    },
+                    "additionalProp3": {
+                      "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/additionalInfo/additionalProp3",
+                      "title": "Additionalprop3",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "string"
+                      ],
+                      "pattern": "^.*$"
+                    }
+                  }
+                }
+              ,
+                "secureForm": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/secureForm",
+                  "title": "Secureform",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "validApplyOffer": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/lendingOfferInfo/validApplyOffer",
+                  "title": "Validapplyoffer",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                }
+              }
+            }
+          ,
+            "investmentOfferInfo": {
+              "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo",
+              "title": "Investmentofferinfo",
+              "type": "object",
+              "required": [
+                "targetUrl",
+                "sourceHeight",
+                "targetHeight",
+                "magicId",
+                "sourceUrl",
+                "leadCode",
+                "zone",
+                "applied",
+                "rejected",
+                "remindmeLater",
+                "submitted",
+                "referenceNumber",
+                "defaultSourceUrl",
+                "defaultHeight",
+                "additionalInfo",
+                "secureForm",
+                "validApplyOffer"
+              ],
+              "properties": {
+                "targetUrl": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/targetUrl",
+                  "title": "Targeturl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "sourceHeight": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/sourceHeight",
+                  "title": "Sourceheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "targetHeight": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/targetHeight",
+                  "title": "Targetheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "magicId": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/magicId",
+                  "title": "Magicid",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "sourceUrl": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/sourceUrl",
+                  "title": "Sourceurl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "leadCode": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/leadCode",
+                  "title": "Leadcode",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "zone": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/zone",
+                  "title": "Zone",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "applied": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/applied",
+                  "title": "Applied",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "rejected": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/rejected",
+                  "title": "Rejected",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "remindmeLater": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/remindmeLater",
+                  "title": "Remindmelater",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "submitted": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/submitted",
+                  "title": "Submitted",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "referenceNumber": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/referenceNumber",
+                  "title": "Referencenumber",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "defaultSourceUrl": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/defaultSourceUrl",
+                  "title": "Defaultsourceurl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "defaultHeight": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/defaultHeight",
+                  "title": "Defaultheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "additionalInfo": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/additionalInfo",
+                  "title": "Additionalinfo",
+                  "type": "object",
+                  "required": [
+                    "additionalProp1",
+                    "additionalProp2",
+                    "additionalProp3"
+                  ],
+                  "properties": {
+                    "additionalProp1": {
+                      "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/additionalInfo/additionalProp1",
+                      "title": "Additionalprop1",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "string"
+                      ],
+                      "pattern": "^.*$"
+                    },
+                    "additionalProp2": {
+                      "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/additionalInfo/additionalProp2",
+                      "title": "Additionalprop2",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "string"
+                      ],
+                      "pattern": "^.*$"
+                    },
+                    "additionalProp3": {
+                      "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/additionalInfo/additionalProp3",
+                      "title": "Additionalprop3",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "string"
+                      ],
+                      "pattern": "^.*$"
+                    }
+                  }
+                }
+              ,
+                "secureForm": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/secureForm",
+                  "title": "Secureform",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "validApplyOffer": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/investmentOfferInfo/validApplyOffer",
+                  "title": "Validapplyoffer",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                }
+              }
+            }
+          ,
+            "contactDetailsOfferInfo": {
+              "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo",
+              "title": "Contactdetailsofferinfo",
+              "type": "object",
+              "required": [
+                "targetUrl",
+                "sourceHeight",
+                "targetHeight",
+                "magicId",
+                "sourceUrl",
+                "leadCode",
+                "zone",
+                "applied",
+                "rejected",
+                "remindmeLater",
+                "submitted",
+                "referenceNumber",
+                "defaultSourceUrl",
+                "defaultHeight",
+                "additionalInfo",
+                "secureForm",
+                "validApplyOffer"
+              ],
+              "properties": {
+                "targetUrl": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/targetUrl",
+                  "title": "Targeturl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "sourceHeight": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/sourceHeight",
+                  "title": "Sourceheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "targetHeight": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/targetHeight",
+                  "title": "Targetheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "magicId": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/magicId",
+                  "title": "Magicid",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "sourceUrl": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/sourceUrl",
+                  "title": "Sourceurl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "leadCode": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/leadCode",
+                  "title": "Leadcode",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "zone": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/zone",
+                  "title": "Zone",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "applied": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/applied",
+                  "title": "Applied",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "rejected": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/rejected",
+                  "title": "Rejected",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "remindmeLater": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/remindmeLater",
+                  "title": "Remindmelater",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "submitted": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/submitted",
+                  "title": "Submitted",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "referenceNumber": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/referenceNumber",
+                  "title": "Referencenumber",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "defaultSourceUrl": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/defaultSourceUrl",
+                  "title": "Defaultsourceurl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "string"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "defaultHeight": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/defaultHeight",
+                  "title": "Defaultheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "additionalInfo": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/additionalInfo",
+                  "title": "Additionalinfo",
+                  "type": "object",
+                  "required": [
+                    "additionalProp1",
+                    "additionalProp2",
+                    "additionalProp3"
+                  ],
+                  "properties": {
+                    "additionalProp1": {
+                      "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/additionalInfo/additionalProp1",
+                      "title": "Additionalprop1",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "string"
+                      ],
+                      "pattern": "^.*$"
+                    },
+                    "additionalProp2": {
+                      "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/additionalInfo/additionalProp2",
+                      "title": "Additionalprop2",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "string"
+                      ],
+                      "pattern": "^.*$"
+                    },
+                    "additionalProp3": {
+                      "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/additionalInfo/additionalProp3",
+                      "title": "Additionalprop3",
+                      "type": "string",
+                      "default": "",
+                      "examples": [
+                        "string"
+                      ],
+                      "pattern": "^.*$"
+                    }
+                  }
+                }
+              ,
+                "secureForm": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/secureForm",
+                  "title": "Secureform",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "validApplyOffer": {
+                  "$id": "#root/OfferOutcomeRs/BodyRs/contactDetailsOfferInfo/validApplyOffer",
+                  "title": "Validapplyoffer",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                }
+              }
+            }
+          ,
+            "lang": {
+              "$id": "#root/OfferOutcomeRs/BodyRs/lang",
+              "title": "Lang",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "loadFlag": {
+              "$id": "#root/OfferOutcomeRs/BodyRs/loadFlag",
+              "title": "Loadflag",
+              "type": "boolean",
+              "examples": [
+                true
+              ],
+              "default": true
+            },
+            "preview": {
+              "$id": "#root/OfferOutcomeRs/BodyRs/preview",
+              "title": "Preview",
+              "type": "boolean",
+              "examples": [
+                true
+              ],
+              "default": true
+            },
+            "logContact": {
+              "$id": "#root/OfferOutcomeRs/BodyRs/logContact",
+              "title": "Logcontact",
+              "type": "boolean",
+              "examples": [
+                true
+              ],
+              "default": true
+            },
+            "hasCreditCard": {
+              "$id": "#root/OfferOutcomeRs/BodyRs/hasCreditCard",
+              "title": "Hascreditcard",
+              "type": "boolean",
+              "examples": [
+                true
+              ],
+              "default": true
+            },
+            "creditCardUrl": {
+              "$id": "#root/OfferOutcomeRs/BodyRs/creditCardUrl",
+              "title": "Creditcardurl",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "showEDBOffer": {
+              "$id": "#root/OfferOutcomeRs/BodyRs/showEDBOffer",
+              "title": "Showedboffer",
+              "type": "boolean",
+              "examples": [
+                true
+              ],
+              "default": true
+            },
+            "showCCOffer": {
+              "$id": "#root/OfferOutcomeRs/BodyRs/showCCOffer",
+              "title": "Showccoffer",
+              "type": "boolean",
+              "examples": [
+                true
+              ],
+              "default": true
+            },
+            "showLendingOffer": {
+              "$id": "#root/OfferOutcomeRs/BodyRs/showLendingOffer",
+              "title": "Showlendingoffer",
+              "type": "boolean",
+              "examples": [
+                true
+              ],
+              "default": true
+            },
+            "showInvestmentOffer": {
+              "$id": "#root/OfferOutcomeRs/BodyRs/showInvestmentOffer",
+              "title": "Showinvestmentoffer",
+              "type": "boolean",
+              "examples": [
+                true
+              ],
+              "default": true
+            },
+            "showContactDetailsOffer": {
+              "$id": "#root/OfferOutcomeRs/BodyRs/showContactDetailsOffer",
+              "title": "Showcontactdetailsoffer",
+              "type": "boolean",
+              "examples": [
+                true
+              ],
+              "default": true
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}

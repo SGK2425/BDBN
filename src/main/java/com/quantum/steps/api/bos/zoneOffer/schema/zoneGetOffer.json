@@ -1,0 +1,865 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1617889198.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "GetOfferRs"
+  ],
+  "properties": {
+    "GetOfferRs": {
+      "$id": "#root/GetOfferRs",
+      "title": "Getofferrs",
+      "type": "object",
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ],
+      "properties": {
+        "HdrRs": {
+          "$id": "#root/GetOfferRs/HdrRs",
+          "title": "Hdrrs",
+          "type": "object",
+          "required": [
+            "callStatus",
+            "hostName",
+            "rqUID",
+            "serverDate",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ],
+          "properties": {
+            "callStatus": {
+              "$id": "#root/GetOfferRs/HdrRs/callStatus",
+              "title": "Callstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Success"
+              ],
+              "pattern": "^.*$"
+            },
+            "hostName": {
+              "$id": "#root/GetOfferRs/HdrRs/hostName",
+              "title": "Hostname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "OLBAPP"
+              ],
+              "pattern": "^.*$"
+            },
+            "rqUID": {
+              "$id": "#root/GetOfferRs/HdrRs/rqUID",
+              "title": "Rquid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "F41B4E19D42A"
+              ],
+              "pattern": "^.*$"
+            },
+            "serverDate": {
+              "$id": "#root/GetOfferRs/HdrRs/serverDate",
+              "title": "Serverdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "2021-04-08T09:35:14.446"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceToken": {
+              "$id": "#root/GetOfferRs/HdrRs/mfaDeviceToken",
+              "title": "Mfadevicetoken",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "PMV6GZKJqFbT8v7JUFvddYef895UVu77dtYGuNa4rLkSlFWGjpm815dJ85D%2B4pGRXZjMYzf3lX1cM7XNXkmA6LgSTofQ%3D%3D"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceTokenExpire": {
+              "$id": "#root/GetOfferRs/HdrRs/mfaDeviceTokenExpire",
+              "title": "Mfadevicetokenexpire",
+              "type": "integer",
+              "examples": [
+                365
+              ],
+              "default": 0
+            }
+          }
+        }
+      ,
+        "BodyRs": {
+          "$id": "#root/GetOfferRs/BodyRs",
+          "title": "Bodyrs",
+          "type": "object",
+          "required": [
+            "showEDBOffer",
+            "showCCOffer",
+            "showLendingOffer",
+            "showInvestmentOffer",
+            "showContactDetailsOffer",
+            "edbOfferInfo",
+            "ccOfferInfo",
+            "lendingOfferInfo",
+            "investmentOfferInfo",
+            "contactDetailsOfferInfo",
+            "lang",
+            "loadFlag",
+            "preview",
+            "logContact",
+            "hasCreditCard",
+            "creditCardUrl"
+          ],
+          "properties": {
+            "showEDBOffer": {
+              "$id": "#root/GetOfferRs/BodyRs/showEDBOffer",
+              "title": "Showedboffer",
+              "type": "boolean",
+              "examples": [
+                true
+              ],
+              "default": true
+            },
+            "showCCOffer": {
+              "$id": "#root/GetOfferRs/BodyRs/showCCOffer",
+              "title": "Showccoffer",
+              "type": "boolean",
+              "examples": [
+                false
+              ],
+              "default": true
+            },
+            "showLendingOffer": {
+              "$id": "#root/GetOfferRs/BodyRs/showLendingOffer",
+              "title": "Showlendingoffer",
+              "type": "boolean",
+              "examples": [
+                false
+              ],
+              "default": true
+            },
+            "showInvestmentOffer": {
+              "$id": "#root/GetOfferRs/BodyRs/showInvestmentOffer",
+              "title": "Showinvestmentoffer",
+              "type": "boolean",
+              "examples": [
+                false
+              ],
+              "default": true
+            },
+            "showContactDetailsOffer": {
+              "$id": "#root/GetOfferRs/BodyRs/showContactDetailsOffer",
+              "title": "Showcontactdetailsoffer",
+              "type": "boolean",
+              "examples": [
+                true
+              ],
+              "default": true
+            },
+            "edbOfferInfo": {
+              "$id": "#root/GetOfferRs/BodyRs/edbOfferInfo",
+              "title": "Edbofferinfo",
+              "type": "object",
+              "required": [
+                "sourceHeight",
+                "targetHeight",
+                "zone",
+                "applied",
+                "rejected",
+                "remindmeLater",
+                "defaultSourceUrl",
+                "defaultHeight",
+                "submitted",
+                "secureForm",
+                "validApplyOffer",
+                "additionalInfo"
+              ],
+              "properties": {
+                "sourceHeight": {
+                  "$id": "#root/GetOfferRs/BodyRs/edbOfferInfo/sourceHeight",
+                  "title": "Sourceheight",
+                  "type": "integer",
+                  "examples": [
+                    123
+                  ],
+                  "default": 0
+                },
+                "targetHeight": {
+                  "$id": "#root/GetOfferRs/BodyRs/edbOfferInfo/targetHeight",
+                  "title": "Targetheight",
+                  "type": "integer",
+                  "examples": [
+                    1030
+                  ],
+                  "default": 0
+                },
+                "zone": {
+                  "$id": "#root/GetOfferRs/BodyRs/edbOfferInfo/zone",
+                  "title": "Zone",
+                  "type": "integer",
+                  "examples": [
+                    1
+                  ],
+                  "default": 0
+                },
+                "applied": {
+                  "$id": "#root/GetOfferRs/BodyRs/edbOfferInfo/applied",
+                  "title": "Applied",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "rejected": {
+                  "$id": "#root/GetOfferRs/BodyRs/edbOfferInfo/rejected",
+                  "title": "Rejected",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "remindmeLater": {
+                  "$id": "#root/GetOfferRs/BodyRs/edbOfferInfo/remindmeLater",
+                  "title": "Remindmelater",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "defaultSourceUrl": {
+                  "$id": "#root/GetOfferRs/BodyRs/edbOfferInfo/defaultSourceUrl",
+                  "title": "Defaultsourceurl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "/LME/Inline/November2017/default_edb_en.html?magicId="
+                  ],
+                  "pattern": "^.*$"
+                },
+                "defaultHeight": {
+                  "$id": "#root/GetOfferRs/BodyRs/edbOfferInfo/defaultHeight",
+                  "title": "Defaultheight",
+                  "type": "integer",
+                  "examples": [
+                    96
+                  ],
+                  "default": 0
+                },
+                "submitted": {
+                  "$id": "#root/GetOfferRs/BodyRs/edbOfferInfo/submitted",
+                  "title": "Submitted",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "secureForm": {
+                  "$id": "#root/GetOfferRs/BodyRs/edbOfferInfo/secureForm",
+                  "title": "Secureform",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "validApplyOffer": {
+                  "$id": "#root/GetOfferRs/BodyRs/edbOfferInfo/validApplyOffer",
+                  "title": "Validapplyoffer",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "additionalInfo": {
+                  "$id": "#root/GetOfferRs/BodyRs/edbOfferInfo/additionalInfo",
+                  "title": "Additionalinfo",
+                  "type": "object",
+                  "properties": {
+                  }
+                }
+
+              }
+            }
+          ,
+            "ccOfferInfo": {
+              "$id": "#root/GetOfferRs/BodyRs/ccOfferInfo",
+              "title": "Ccofferinfo",
+              "type": "object",
+              "required": [
+                "sourceHeight",
+                "targetHeight",
+                "zone",
+                "applied",
+                "rejected",
+                "remindmeLater",
+                "defaultSourceUrl",
+                "defaultHeight",
+                "submitted",
+                "secureForm",
+                "validApplyOffer",
+                "additionalInfo"
+              ],
+              "properties": {
+                "sourceHeight": {
+                  "$id": "#root/GetOfferRs/BodyRs/ccOfferInfo/sourceHeight",
+                  "title": "Sourceheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "targetHeight": {
+                  "$id": "#root/GetOfferRs/BodyRs/ccOfferInfo/targetHeight",
+                  "title": "Targetheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "zone": {
+                  "$id": "#root/GetOfferRs/BodyRs/ccOfferInfo/zone",
+                  "title": "Zone",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "applied": {
+                  "$id": "#root/GetOfferRs/BodyRs/ccOfferInfo/applied",
+                  "title": "Applied",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "rejected": {
+                  "$id": "#root/GetOfferRs/BodyRs/ccOfferInfo/rejected",
+                  "title": "Rejected",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "remindmeLater": {
+                  "$id": "#root/GetOfferRs/BodyRs/ccOfferInfo/remindmeLater",
+                  "title": "Remindmelater",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "defaultSourceUrl": {
+                  "$id": "#root/GetOfferRs/BodyRs/ccOfferInfo/defaultSourceUrl",
+                  "title": "Defaultsourceurl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "/LME/Inline/November2017/default_no_card_en.html?magicId="
+                  ],
+                  "pattern": "^.*$"
+                },
+                "defaultHeight": {
+                  "$id": "#root/GetOfferRs/BodyRs/ccOfferInfo/defaultHeight",
+                  "title": "Defaultheight",
+                  "type": "integer",
+                  "examples": [
+                    96
+                  ],
+                  "default": 0
+                },
+                "submitted": {
+                  "$id": "#root/GetOfferRs/BodyRs/ccOfferInfo/submitted",
+                  "title": "Submitted",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "secureForm": {
+                  "$id": "#root/GetOfferRs/BodyRs/ccOfferInfo/secureForm",
+                  "title": "Secureform",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "validApplyOffer": {
+                  "$id": "#root/GetOfferRs/BodyRs/ccOfferInfo/validApplyOffer",
+                  "title": "Validapplyoffer",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "additionalInfo": {
+                  "$id": "#root/GetOfferRs/BodyRs/ccOfferInfo/additionalInfo",
+                  "title": "Additionalinfo",
+                  "type": "object",
+                  "properties": {
+                  }
+                }
+
+              }
+            }
+          ,
+            "lendingOfferInfo": {
+              "$id": "#root/GetOfferRs/BodyRs/lendingOfferInfo",
+              "title": "Lendingofferinfo",
+              "type": "object",
+              "required": [
+                "sourceHeight",
+                "targetHeight",
+                "zone",
+                "applied",
+                "rejected",
+                "remindmeLater",
+                "defaultSourceUrl",
+                "defaultHeight",
+                "submitted",
+                "secureForm",
+                "validApplyOffer",
+                "additionalInfo"
+              ],
+              "properties": {
+                "sourceHeight": {
+                  "$id": "#root/GetOfferRs/BodyRs/lendingOfferInfo/sourceHeight",
+                  "title": "Sourceheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "targetHeight": {
+                  "$id": "#root/GetOfferRs/BodyRs/lendingOfferInfo/targetHeight",
+                  "title": "Targetheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "zone": {
+                  "$id": "#root/GetOfferRs/BodyRs/lendingOfferInfo/zone",
+                  "title": "Zone",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "applied": {
+                  "$id": "#root/GetOfferRs/BodyRs/lendingOfferInfo/applied",
+                  "title": "Applied",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "rejected": {
+                  "$id": "#root/GetOfferRs/BodyRs/lendingOfferInfo/rejected",
+                  "title": "Rejected",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "remindmeLater": {
+                  "$id": "#root/GetOfferRs/BodyRs/lendingOfferInfo/remindmeLater",
+                  "title": "Remindmelater",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "defaultSourceUrl": {
+                  "$id": "#root/GetOfferRs/BodyRs/lendingOfferInfo/defaultSourceUrl",
+                  "title": "Defaultsourceurl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "/LME/Inline/November2017/default_loans_mortgages_en.html?magicId="
+                  ],
+                  "pattern": "^.*$"
+                },
+                "defaultHeight": {
+                  "$id": "#root/GetOfferRs/BodyRs/lendingOfferInfo/defaultHeight",
+                  "title": "Defaultheight",
+                  "type": "integer",
+                  "examples": [
+                    96
+                  ],
+                  "default": 0
+                },
+                "submitted": {
+                  "$id": "#root/GetOfferRs/BodyRs/lendingOfferInfo/submitted",
+                  "title": "Submitted",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "secureForm": {
+                  "$id": "#root/GetOfferRs/BodyRs/lendingOfferInfo/secureForm",
+                  "title": "Secureform",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "validApplyOffer": {
+                  "$id": "#root/GetOfferRs/BodyRs/lendingOfferInfo/validApplyOffer",
+                  "title": "Validapplyoffer",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "additionalInfo": {
+                  "$id": "#root/GetOfferRs/BodyRs/lendingOfferInfo/additionalInfo",
+                  "title": "Additionalinfo",
+                  "type": "object",
+                  "properties": {
+                  }
+                }
+
+              }
+            }
+          ,
+            "investmentOfferInfo": {
+              "$id": "#root/GetOfferRs/BodyRs/investmentOfferInfo",
+              "title": "Investmentofferinfo",
+              "type": "object",
+              "required": [
+                "sourceHeight",
+                "targetHeight",
+                "zone",
+                "applied",
+                "rejected",
+                "remindmeLater",
+                "defaultSourceUrl",
+                "defaultHeight",
+                "submitted",
+                "secureForm",
+                "validApplyOffer",
+                "additionalInfo"
+              ],
+              "properties": {
+                "sourceHeight": {
+                  "$id": "#root/GetOfferRs/BodyRs/investmentOfferInfo/sourceHeight",
+                  "title": "Sourceheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "targetHeight": {
+                  "$id": "#root/GetOfferRs/BodyRs/investmentOfferInfo/targetHeight",
+                  "title": "Targetheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "zone": {
+                  "$id": "#root/GetOfferRs/BodyRs/investmentOfferInfo/zone",
+                  "title": "Zone",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "applied": {
+                  "$id": "#root/GetOfferRs/BodyRs/investmentOfferInfo/applied",
+                  "title": "Applied",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "rejected": {
+                  "$id": "#root/GetOfferRs/BodyRs/investmentOfferInfo/rejected",
+                  "title": "Rejected",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "remindmeLater": {
+                  "$id": "#root/GetOfferRs/BodyRs/investmentOfferInfo/remindmeLater",
+                  "title": "Remindmelater",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "defaultSourceUrl": {
+                  "$id": "#root/GetOfferRs/BodyRs/investmentOfferInfo/defaultSourceUrl",
+                  "title": "Defaultsourceurl",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "/LME/Inline/November2017/default_investments_en.html?magicId="
+                  ],
+                  "pattern": "^.*$"
+                },
+                "defaultHeight": {
+                  "$id": "#root/GetOfferRs/BodyRs/investmentOfferInfo/defaultHeight",
+                  "title": "Defaultheight",
+                  "type": "integer",
+                  "examples": [
+                    96
+                  ],
+                  "default": 0
+                },
+                "submitted": {
+                  "$id": "#root/GetOfferRs/BodyRs/investmentOfferInfo/submitted",
+                  "title": "Submitted",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "secureForm": {
+                  "$id": "#root/GetOfferRs/BodyRs/investmentOfferInfo/secureForm",
+                  "title": "Secureform",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "validApplyOffer": {
+                  "$id": "#root/GetOfferRs/BodyRs/investmentOfferInfo/validApplyOffer",
+                  "title": "Validapplyoffer",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "additionalInfo": {
+                  "$id": "#root/GetOfferRs/BodyRs/investmentOfferInfo/additionalInfo",
+                  "title": "Additionalinfo",
+                  "type": "object",
+                  "properties": {
+                  }
+                }
+
+              }
+            }
+          ,
+            "contactDetailsOfferInfo": {
+              "$id": "#root/GetOfferRs/BodyRs/contactDetailsOfferInfo",
+              "title": "Contactdetailsofferinfo",
+              "type": "object",
+              "required": [
+                "sourceHeight",
+                "targetHeight",
+                "zone",
+                "applied",
+                "rejected",
+                "remindmeLater",
+                "defaultHeight",
+                "submitted",
+                "secureForm",
+                "validApplyOffer",
+                "additionalInfo"
+              ],
+              "properties": {
+                "sourceHeight": {
+                  "$id": "#root/GetOfferRs/BodyRs/contactDetailsOfferInfo/sourceHeight",
+                  "title": "Sourceheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "targetHeight": {
+                  "$id": "#root/GetOfferRs/BodyRs/contactDetailsOfferInfo/targetHeight",
+                  "title": "Targetheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "zone": {
+                  "$id": "#root/GetOfferRs/BodyRs/contactDetailsOfferInfo/zone",
+                  "title": "Zone",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "applied": {
+                  "$id": "#root/GetOfferRs/BodyRs/contactDetailsOfferInfo/applied",
+                  "title": "Applied",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "rejected": {
+                  "$id": "#root/GetOfferRs/BodyRs/contactDetailsOfferInfo/rejected",
+                  "title": "Rejected",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "remindmeLater": {
+                  "$id": "#root/GetOfferRs/BodyRs/contactDetailsOfferInfo/remindmeLater",
+                  "title": "Remindmelater",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "defaultHeight": {
+                  "$id": "#root/GetOfferRs/BodyRs/contactDetailsOfferInfo/defaultHeight",
+                  "title": "Defaultheight",
+                  "type": "integer",
+                  "examples": [
+                    0
+                  ],
+                  "default": 0
+                },
+                "submitted": {
+                  "$id": "#root/GetOfferRs/BodyRs/contactDetailsOfferInfo/submitted",
+                  "title": "Submitted",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "secureForm": {
+                  "$id": "#root/GetOfferRs/BodyRs/contactDetailsOfferInfo/secureForm",
+                  "title": "Secureform",
+                  "type": "boolean",
+                  "examples": [
+                    false
+                  ],
+                  "default": true
+                },
+                "validApplyOffer": {
+                  "$id": "#root/GetOfferRs/BodyRs/contactDetailsOfferInfo/validApplyOffer",
+                  "title": "Validapplyoffer",
+                  "type": "boolean",
+                  "examples": [
+                    true
+                  ],
+                  "default": true
+                },
+                "additionalInfo": {
+                  "$id": "#root/GetOfferRs/BodyRs/contactDetailsOfferInfo/additionalInfo",
+                  "title": "Additionalinfo",
+                  "type": "object",
+                  "properties": {
+                  }
+                }
+
+              }
+            }
+          ,
+            "lang": {
+              "$id": "#root/GetOfferRs/BodyRs/lang",
+              "title": "Lang",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "en"
+              ],
+              "pattern": "^.*$"
+            },
+            "loadFlag": {
+              "$id": "#root/GetOfferRs/BodyRs/loadFlag",
+              "title": "Loadflag",
+              "type": "boolean",
+              "examples": [
+                true
+              ],
+              "default": true
+            },
+            "preview": {
+              "$id": "#root/GetOfferRs/BodyRs/preview",
+              "title": "Preview",
+              "type": "boolean",
+              "examples": [
+                false
+              ],
+              "default": true
+            },
+            "logContact": {
+              "$id": "#root/GetOfferRs/BodyRs/logContact",
+              "title": "Logcontact",
+              "type": "boolean",
+              "examples": [
+                false
+              ],
+              "default": true
+            },
+            "hasCreditCard": {
+              "$id": "#root/GetOfferRs/BodyRs/hasCreditCard",
+              "title": "Hascreditcard",
+              "type": "boolean",
+              "examples": [
+                false
+              ],
+              "default": true
+            },
+            "creditCardUrl": {
+              "$id": "#root/GetOfferRs/BodyRs/creditCardUrl",
+              "title": "Creditcardurl",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "banking/OLBmain/ssoWeblending?mode=confirmation&step=new&language=en&accounttype=personal"
+              ],
+              "pattern": "^.*$"
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}

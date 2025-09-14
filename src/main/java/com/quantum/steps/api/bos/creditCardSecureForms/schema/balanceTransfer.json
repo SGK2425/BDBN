@@ -1,0 +1,181 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1617201334.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "BalanceTransferRs"
+  ],
+  "properties": {
+    "BalanceTransferRs": {
+      "$id": "#root/BalanceTransferRs",
+      "title": "Balancetransferrs",
+      "type": "object",
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ],
+      "properties": {
+        "HdrRs": {
+          "$id": "#root/BalanceTransferRs/HdrRs",
+          "title": "Hdrrs",
+          "type": "object",
+          "required": [
+            "callStatus",
+            "hostName",
+            "serverDate",
+            "rqUID",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ],
+          "properties": {
+            "callStatus": {
+              "$id": "#root/BalanceTransferRs/HdrRs/callStatus",
+              "title": "Callstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "hostName": {
+              "$id": "#root/BalanceTransferRs/HdrRs/hostName",
+              "title": "Hostname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "serverDate": {
+              "$id": "#root/BalanceTransferRs/HdrRs/serverDate",
+              "title": "Serverdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "rqUID": {
+              "$id": "#root/BalanceTransferRs/HdrRs/rqUID",
+              "title": "Rquid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceToken": {
+              "$id": "#root/BalanceTransferRs/HdrRs/mfaDeviceToken",
+              "title": "Mfadevicetoken",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceTokenExpire": {
+              "$id": "#root/BalanceTransferRs/HdrRs/mfaDeviceTokenExpire",
+              "title": "Mfadevicetokenexpire",
+              "type": "integer",
+              "examples": [
+                0
+              ],
+              "default": 0
+            }
+          }
+        }
+      ,
+        "BodyRs": {
+          "$id": "#root/BalanceTransferRs/BodyRs",
+          "title": "Bodyrs",
+          "type": "object",
+          "required": [
+            "cardNumber",
+            "accountTransferDetails",
+            "referenceNumber"
+          ],
+          "properties": {
+            "cardNumber": {
+              "$id": "#root/BalanceTransferRs/BodyRs/cardNumber",
+              "title": "Cardnumber",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "accountTransferDetails": {
+              "$id": "#root/BalanceTransferRs/BodyRs/accountTransferDetails",
+              "title": "Accounttransferdetails",
+              "type": "array",
+              "default": [],
+              "items":{
+                "$id": "#root/BalanceTransferRs/BodyRs/accountTransferDetails/items",
+                "title": "Items",
+                "type": "object",
+                "required": [
+                  "accountName",
+                  "accountNumber",
+                  "amount"
+                ],
+                "properties": {
+                  "accountName": {
+                    "$id": "#root/BalanceTransferRs/BodyRs/accountTransferDetails/items/accountName",
+                    "title": "Accountname",
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "string"
+                    ],
+                    "pattern": "^.*$"
+                  },
+                  "accountNumber": {
+                    "$id": "#root/BalanceTransferRs/BodyRs/accountTransferDetails/items/accountNumber",
+                    "title": "Accountnumber",
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "string"
+                    ],
+                    "pattern": "^.*$"
+                  },
+                  "amount": {
+                    "$id": "#root/BalanceTransferRs/BodyRs/accountTransferDetails/items/amount",
+                    "title": "Amount",
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "string"
+                    ],
+                    "pattern": "^.*$"
+                  }
+                }
+              }
+
+            },
+            "referenceNumber": {
+              "$id": "#root/BalanceTransferRs/BodyRs/referenceNumber",
+              "title": "Referencenumber",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}

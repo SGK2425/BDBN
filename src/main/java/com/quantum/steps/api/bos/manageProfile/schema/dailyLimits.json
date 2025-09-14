@@ -1,0 +1,108 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "GetDebitCardClassLimitsRs": {
+      "type": "object",
+      "properties": {
+        "HdrRs": {
+          "type": "object",
+          "properties": {
+            "callStatus": {
+              "type": "string"
+            },
+            "hostName": {
+              "type": "string"
+            },
+            "rqUID": {
+              "type": "string"
+            },
+            "serverDate": {
+              "type": "string"
+            },
+            "mfaDeviceToken": {
+              "type": "string"
+            },
+            "mfaDeviceTokenExpire": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "callStatus",
+            "hostName",
+            "rqUID",
+            "serverDate",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ]
+        },
+        "BodyRs": {
+          "type": "object",
+          "properties": {
+            "staticDeposit": {
+              "type": "string"
+            },
+            "onLinkDeposit": {
+              "type": "string"
+            },
+            "staticDailyPrivilege": {
+              "type": "string"
+            },
+            "onLinkDailyPrivilege": {
+              "type": "string"
+            },
+            "staticWithdrawal": {
+              "type": "string"
+            },
+            "onLinkWithdrawal": {
+              "type": "string"
+            },
+            "staticReceiving": {
+              "type": "string"
+            },
+            "staticPurchase": {
+              "type": "string"
+            },
+            "onLinkPurchase": {
+              "type": "string"
+            },
+            "staticPayBill": {
+              "type": "string"
+            },
+            "onLinkPayBill": {
+              "type": "string"
+            },
+            "staticOnHoldDays": {
+              "type": "string"
+            },
+            "limitClass": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "staticDeposit",
+            "onLinkDeposit",
+            "staticDailyPrivilege",
+            "onLinkDailyPrivilege",
+            "staticWithdrawal",
+            "onLinkWithdrawal",
+            "staticReceiving",
+            "staticPurchase",
+            "onLinkPurchase",
+            "staticPayBill",
+            "onLinkPayBill",
+            "staticOnHoldDays",
+            "limitClass"
+          ]
+        }
+      },
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ]
+    }
+  },
+  "required": [
+    "GetDebitCardClassLimitsRs"
+  ]
+}

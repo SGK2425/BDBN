@@ -1,0 +1,153 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1617753341.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "DownloadCCTransactionsRs"
+  ],
+  "properties": {
+    "DownloadCCTransactionsRs": {
+      "$id": "#root/DownloadCCTransactionsRs",
+      "title": "Downloadcctransactionsrs",
+      "type": "object",
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ],
+      "properties": {
+        "HdrRs": {
+          "$id": "#root/DownloadCCTransactionsRs/HdrRs",
+          "title": "Hdrrs",
+          "type": "object",
+          "required": [
+            "callStatus",
+            "hostName",
+            "serverDate",
+            "rqUID",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ],
+          "properties": {
+            "callStatus": {
+              "$id": "#root/DownloadCCTransactionsRs/HdrRs/callStatus",
+              "title": "Callstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "hostName": {
+              "$id": "#root/DownloadCCTransactionsRs/HdrRs/hostName",
+              "title": "Hostname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "serverDate": {
+              "$id": "#root/DownloadCCTransactionsRs/HdrRs/serverDate",
+              "title": "Serverdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "rqUID": {
+              "$id": "#root/DownloadCCTransactionsRs/HdrRs/rqUID",
+              "title": "Rquid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceToken": {
+              "$id": "#root/DownloadCCTransactionsRs/HdrRs/mfaDeviceToken",
+              "title": "Mfadevicetoken",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceTokenExpire": {
+              "$id": "#root/DownloadCCTransactionsRs/HdrRs/mfaDeviceTokenExpire",
+              "title": "Mfadevicetokenexpire",
+              "type": "integer",
+              "examples": [
+                0
+              ],
+              "default": 0
+            }
+          }
+        }
+      ,
+        "BodyRs": {
+          "$id": "#root/DownloadCCTransactionsRs/BodyRs",
+          "title": "Bodyrs",
+          "type": "object",
+          "required": [
+            "header",
+            "contentType",
+            "pfmFile",
+            "lastDownloadDate"
+          ],
+          "properties": {
+            "header": {
+              "$id": "#root/DownloadCCTransactionsRs/BodyRs/header",
+              "title": "Header",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "contentType": {
+              "$id": "#root/DownloadCCTransactionsRs/BodyRs/contentType",
+              "title": "Contenttype",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "pfmFile": {
+              "$id": "#root/DownloadCCTransactionsRs/BodyRs/pfmFile",
+              "title": "Pfmfile",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "[^']+"
+            },
+            "lastDownloadDate": {
+              "$id": "#root/DownloadCCTransactionsRs/BodyRs/lastDownloadDate",
+              "title": "Lastdownloaddate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}

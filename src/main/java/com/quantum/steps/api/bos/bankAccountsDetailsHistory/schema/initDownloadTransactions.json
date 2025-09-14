@@ -1,0 +1,163 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "InitDownloadBankTransactionsRs": {
+      "type": "object",
+      "properties": {
+        "HdrRs": {
+          "type": "object",
+          "properties": {
+            "callStatus": {
+              "type": "string"
+            },
+            "hostName": {
+              "type": "string"
+            },
+            "rqUID": {
+              "type": "string"
+            },
+            "serverDate": {
+              "type": "string"
+            },
+            "mfaDeviceToken": {
+              "type": "string"
+            },
+            "mfaDeviceTokenExpire": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "callStatus",
+            "hostName",
+            "rqUID",
+            "serverDate",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ]
+        },
+        "BodyRs": {
+          "type": "object",
+          "properties": {
+            "language": {
+              "type": "string"
+            },
+            "accountList": {
+              "type": "array",
+              "items": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "accountNumber": {
+                      "type": "string"
+                    },
+                    "lastDownloadDate": {
+                      "type": "string"
+                    },
+                    "pfm": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "accountNumber",
+                    "lastDownloadDate",
+                    "pfm"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "lastDownloadDate": {
+                      "type": "string"
+                    },
+                    "pfm": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "lastDownloadDate",
+                    "pfm"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "accountNumber": {
+                      "type": "string"
+                    },
+                    "lastDownloadDate": {
+                      "type": "string"
+                    },
+                    "pfm": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "accountNumber",
+                    "lastDownloadDate",
+                    "pfm"
+                  ]
+                }
+              ]
+            },
+            "unlinkedAccountList": {
+              "type": "array",
+              "items": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "accountNumber": {
+                      "type": "string"
+                    },
+                    "lastDownloadDate": {
+                      "type": "string"
+                    },
+                    "pfm": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "accountNumber",
+                    "lastDownloadDate",
+                    "pfm"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "accountNumber": {
+                      "type": "string"
+                    },
+                    "lastDownloadDate": {
+                      "type": "string"
+                    },
+                    "pfm": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "accountNumber",
+                    "lastDownloadDate",
+                    "pfm"
+                  ]
+                }
+              ]
+            }
+          },
+          "required": [
+            "language",
+            "accountList",
+            "unlinkedAccountList"
+          ]
+        }
+      },
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ]
+    }
+  },
+  "required": [
+    "InitDownloadBankTransactionsRs"
+  ]
+}

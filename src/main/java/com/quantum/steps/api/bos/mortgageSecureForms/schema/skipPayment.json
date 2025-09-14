@@ -1,0 +1,92 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "SkipPaymentRs": {
+      "type": "object",
+      "properties": {
+        "HdrRs": {
+          "type": "object",
+          "properties": {
+            "callStatus": {
+              "type": "string"
+            },
+            "hostName": {
+              "type": "string"
+            },
+            "rqUID": {
+              "type": "string"
+            },
+            "serverDate": {
+              "type": "string"
+            },
+            "mfaDeviceToken": {
+              "type": "string"
+            },
+            "mfaDeviceTokenExpire": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "callStatus",
+            "hostName",
+            "rqUID",
+            "serverDate",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ]
+        },
+        "BodyRs": {
+          "type": "object",
+          "properties": {
+            "mortgageIndex": {
+              "type": "integer"
+            },
+            "skipPaymentDate": {
+              "type": "string"
+            },
+            "referenceNumber": {
+              "type": "string"
+            },
+            "noOfSkipPayments": {
+              "type": "string"
+            },
+            "reasonForRequest": {
+              "type": "string"
+            },
+            "guarantorPassword": {
+              "type": "string"
+            },
+            "coBorrowerPassword": {
+              "type": "string"
+            },
+            "guarantorCardNumber": {
+              "type": "string"
+            },
+            "coBorrowerCardNumber": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "mortgageIndex",
+            "skipPaymentDate",
+            "referenceNumber",
+            "noOfSkipPayments",
+            "reasonForRequest",
+            "guarantorPassword",
+            "coBorrowerPassword",
+            "guarantorCardNumber",
+            "coBorrowerCardNumber"
+          ]
+        }
+      },
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ]
+    }
+  },
+  "required": [
+    "SkipPaymentRs"
+  ]
+}

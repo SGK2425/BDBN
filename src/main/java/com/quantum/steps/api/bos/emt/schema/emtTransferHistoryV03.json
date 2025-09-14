@@ -1,0 +1,513 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "GetEMTTransactionHistoryRs": {
+      "type": "object",
+      "properties": {
+        "HdrRs": {
+          "type": "object",
+          "properties": {
+            "callStatus": {
+              "type": "string"
+            },
+            "hostName": {
+              "type": "string"
+            },
+            "serverDate": {
+              "type": "string"
+            },
+            "rqUID": {
+              "type": "string"
+            },
+            "mfaDeviceToken": {
+              "type": "string"
+            },
+            "mfaDeviceTokenExpire": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "callStatus",
+            "hostName",
+            "serverDate",
+            "rqUID",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ]
+        },
+        "BodyRs": {
+          "type": "object",
+          "properties": {
+            "senderProfile": {
+              "type": "object",
+              "properties": {
+                "senderFirstName": {
+                  "type": "string"
+                },
+                "senderLastName": {
+                  "type": "string"
+                },
+                "senderBusinessName": {
+                  "type": "string"
+                },
+                "businessLegalName": {
+                  "type": "string"
+                },
+                "businessTradeName": {
+                  "type": "string"
+                },
+                "senderLang": {
+                  "type": "string"
+                },
+                "emailAddress": {
+                  "type": "string"
+                },
+                "isIRRegistered": {
+                  "type": "string"
+                },
+                "isEMTRegistered": {
+                  "type": "string"
+                },
+                "pilotEnabled": {
+                  "type": "boolean"
+                },
+                "pilotCard": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "pilotEnabled",
+                "pilotCard"
+              ]
+            },
+            "emtPayment": {
+              "type": "array",
+              "items": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "transferReferenceId": {
+                      "type": "string"
+                    },
+                    "paymentId": {
+                      "type": "string"
+                    },
+                    "confirmationNumber": {
+                      "type": "string"
+                    },
+                    "recipientId": {
+                      "type": "string"
+                    },
+                    "recipientName": {
+                      "type": "string"
+                    },
+                    "recipientEmailAddress": {
+                      "type": "string"
+                    },
+                    "senderName": {
+                      "type": "string"
+                    },
+                    "senderEmailAddress": {
+                      "type": "string"
+                    },
+                    "transactionDate": {
+                      "type": "integer"
+                    },
+                    "expiryDate": {
+                      "type": "string"
+                    },
+                    "amount": {
+                      "type": "string"
+                    },
+                    "curCode": {
+                      "type": "string"
+                    },
+                    "transactionStatus": {
+                      "type": "string"
+                    },
+                    "memo": {
+                      "type": "string"
+                    },
+                    "transactionCategory": {
+                      "type": "string"
+                    },
+                    "transactionReceivedDate": {
+                      "type": "string"
+                    },
+                    "unstructuredRemittanceInfo": {
+                      "type": "string"
+                    },
+                    "structuredRemittanceInfo": {
+                      "type": "array",
+                      "items": [
+                        {
+                          "type": "object",
+                          "properties": {
+                            "documentInfo": {
+                              "type": "object",
+                              "properties": {
+                                "type": {
+                                  "type": "string"
+                                },
+                                "id": {
+                                  "type": "string"
+                                },
+                                "date": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "type",
+                                "id",
+                                "date"
+                              ]
+                            },
+                            "documentAmountInfo": {
+                              "type": "object",
+                              "properties": {
+                                "amountDue": {
+                                  "type": "integer"
+                                },
+                                "amountPaid": {
+                                  "type": "integer"
+                                },
+                                "adjustmentAmount": {
+                                  "type": "integer"
+                                },
+                                "adjustmentCreditDebitIndicator": {
+                                  "type": "string"
+                                },
+                                "adjustmentReason": {
+                                  "type": "string"
+                                },
+                                "adjustmentMemo": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "amountDue",
+                                "amountPaid",
+                                "adjustmentAmount",
+                                "adjustmentCreditDebitIndicator",
+                                "adjustmentReason",
+                                "adjustmentMemo"
+                              ]
+                            },
+                            "creditorReferenceInfo": {
+                              "type": "object",
+                              "properties": {
+                                "type": {
+                                  "type": "string"
+                                },
+                                "info": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "type",
+                                "info"
+                              ]
+                            },
+                            "creditorInfo": {
+                              "type": "object",
+                              "properties": {
+                                "name": {
+                                  "type": "string"
+                                },
+                                "contactName": {
+                                  "type": "string"
+                                },
+                                "phoneNumber": {
+                                  "type": "string"
+                                },
+                                "mobileNumber": {
+                                  "type": "string"
+                                },
+                                "faxNumber": {
+                                  "type": "string"
+                                },
+                                "emailAddress": {
+                                  "type": "string"
+                                },
+                                "department": {
+                                  "type": "string"
+                                },
+                                "organizationId": {
+                                  "type": "string"
+                                },
+                                "organizationType": {
+                                  "type": "string"
+                                },
+                                "countryOfResidenceCode": {
+                                  "type": "string"
+                                },
+                                "address": {
+                                  "type": "object",
+                                  "properties": {
+                                    "type": {
+                                      "type": "string"
+                                    },
+                                    "buildingNumber": {
+                                      "type": "string"
+                                    },
+                                    "buildingName": {
+                                      "type": "string"
+                                    },
+                                    "department": {
+                                      "type": "string"
+                                    },
+                                    "subDepartment": {
+                                      "type": "string"
+                                    },
+                                    "streetName": {
+                                      "type": "string"
+                                    },
+                                    "townName": {
+                                      "type": "string"
+                                    },
+                                    "country": {
+                                      "type": "string"
+                                    },
+                                    "countrySubDivision": {
+                                      "type": "string"
+                                    },
+                                    "postalCode": {
+                                      "type": "string"
+                                    },
+                                    "condensedAddressInfo": {
+                                      "type": "array",
+                                      "items": [
+                                        {
+                                          "type": "string"
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  "required": [
+                                    "type",
+                                    "buildingNumber",
+                                    "buildingName",
+                                    "department",
+                                    "subDepartment",
+                                    "streetName",
+                                    "townName",
+                                    "country",
+                                    "countrySubDivision",
+                                    "postalCode",
+                                    "condensedAddressInfo"
+                                  ]
+                                }
+                              },
+                              "required": [
+                                "name",
+                                "contactName",
+                                "phoneNumber",
+                                "mobileNumber",
+                                "faxNumber",
+                                "emailAddress",
+                                "department",
+                                "organizationId",
+                                "organizationType",
+                                "countryOfResidenceCode",
+                                "address"
+                              ]
+                            },
+                            "debtorInfo": {
+                              "type": "object",
+                              "properties": {
+                                "name": {
+                                  "type": "string"
+                                },
+                                "contactName": {
+                                  "type": "string"
+                                },
+                                "phoneNumber": {
+                                  "type": "string"
+                                },
+                                "mobileNumber": {
+                                  "type": "string"
+                                },
+                                "faxNumber": {
+                                  "type": "string"
+                                },
+                                "emailAddress": {
+                                  "type": "string"
+                                },
+                                "department": {
+                                  "type": "string"
+                                },
+                                "organizationId": {
+                                  "type": "string"
+                                },
+                                "organizationType": {
+                                  "type": "string"
+                                },
+                                "countryOfResidenceCode": {
+                                  "type": "string"
+                                },
+                                "address": {
+                                  "type": "object",
+                                  "properties": {
+                                    "type": {
+                                      "type": "string"
+                                    },
+                                    "buildingNumber": {
+                                      "type": "string"
+                                    },
+                                    "buildingName": {
+                                      "type": "string"
+                                    },
+                                    "department": {
+                                      "type": "string"
+                                    },
+                                    "subDepartment": {
+                                      "type": "string"
+                                    },
+                                    "streetName": {
+                                      "type": "string"
+                                    },
+                                    "townName": {
+                                      "type": "string"
+                                    },
+                                    "country": {
+                                      "type": "string"
+                                    },
+                                    "countrySubDivision": {
+                                      "type": "string"
+                                    },
+                                    "postalCode": {
+                                      "type": "string"
+                                    },
+                                    "condensedAddressInfo": {
+                                      "type": "array",
+                                      "items": [
+                                        {
+                                          "type": "string"
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  "required": [
+                                    "type",
+                                    "buildingNumber",
+                                    "buildingName",
+                                    "department",
+                                    "subDepartment",
+                                    "streetName",
+                                    "townName",
+                                    "country",
+                                    "countrySubDivision",
+                                    "postalCode",
+                                    "condensedAddressInfo"
+                                  ]
+                                }
+                              },
+                              "required": [
+                                "name",
+                                "contactName",
+                                "phoneNumber",
+                                "mobileNumber",
+                                "faxNumber",
+                                "emailAddress",
+                                "department",
+                                "organizationId",
+                                "organizationType",
+                                "countryOfResidenceCode",
+                                "address"
+                              ]
+                            },
+                            "additionalInfo": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "documentInfo",
+                            "documentAmountInfo",
+                            "creditorReferenceInfo",
+                            "creditorInfo",
+                            "debtorInfo",
+                            "additionalInfo"
+                          ]
+                        }
+                      ]
+                    },
+                    "status": {
+                      "type": "string"
+                    },
+                    "type": {
+                      "type": "string"
+                    },
+                    "emailAddress": {
+                      "type": "string"
+                    },
+                    "structuredRemittanceInfoAvailable": {
+                      "type": "boolean"
+                    },
+                    "transactionStatusPending": {
+                      "type": "boolean"
+                    },
+                    "transactionStatusActionable": {
+                      "type": "boolean"
+                    },
+                    "sendDate": {
+                      "type": "string"
+                    },
+                    "receivedDate": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "transferReferenceId",
+                    "paymentId",
+                    "confirmationNumber",
+                    "recipientId",
+                    "recipientName",
+                    "recipientEmailAddress",
+                    "transactionDate",
+                    "expiryDate",
+                    "amount",
+                    "transactionStatus",
+                    "transactionCategory",
+                    "status",
+                    "type",
+                    "emailAddress",
+                    "structuredRemittanceInfoAvailable",
+                    "transactionStatusPending",
+                    "transactionStatusActionable",
+                    "sendDate",
+                    "receivedDate"
+                  ]
+                }
+              ]
+            },
+            "moreRecord": {
+              "type": "string"
+            },
+            "warning": {
+              "type": "string"
+            },
+            "warningCode": {
+              "type": "string"
+            },
+            "userEmail": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "senderProfile",
+            "emtPayment",
+            "moreRecord"
+          ]
+        }
+      },
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ]
+    }
+  },
+  "required": [
+    "GetEMTTransactionHistoryRs"
+  ]
+}

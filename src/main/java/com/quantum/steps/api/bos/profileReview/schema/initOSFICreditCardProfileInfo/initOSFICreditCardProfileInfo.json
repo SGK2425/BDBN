@@ -1,0 +1,247 @@
+{
+  "InitOSFICreditCardProfileInfoRs": {
+    "HdrRs": {
+      "callStatus": "string",
+      "hostName": "string",
+      "serverDate": "string",
+      "rqUID": "string",
+      "mfaDeviceToken": "string",
+      "mfaDeviceTokenExpire": 0
+    },
+    "BodyRs": {
+      "primaryAddress": {
+        "building": "123",
+        "home": true,
+        "inCareOf": "string",
+        "postal": "M1M1M1",
+        "statement": false,
+        "streetName": "Kings Street",
+        "streetNumber": "100",
+        "apartmentSuit": "102",
+        "city": "Toronto",
+        "province": "ON",
+        "geographicArea": "string",
+        "apartmentSuiteType": "APT",
+        "apartmentSuiteNumber": "102",
+        "deliveryModeType": "GD",
+        "deliveryModeName": "string",
+        "deliveryInstallationType": "string",
+        "deliveryInstallationQualifier": "string",
+        "deliveryInstallationName": "string",
+        "deliveryModeIndicator": "string",
+        "deliveryInstallationIndicator": "string",
+        "extraDeliveryInfo": "string",
+        "functionTitleInfo": "string",
+        "deptGroupInfo": "string",
+        "floor": "2",
+        "notes": "string",
+        "country": "CA",
+        "description": "string",
+        "businessTelephoneNumber": "614-123-1234",
+        "homeTelephoneNumber": "614-123-1234",
+        "mobileTelephoneNumber": "614-123-1234",
+        "faxTelephoneNumber": "614-123-1234",
+        "postalManagementVerificationCodeOcif": "string",
+        "emailAddress": "test123@bmo.com",
+        "valid": true,
+        "physicalAddress": true,
+        "ruralAddress": true,
+        "foreign": true
+      },
+      "physicalAddress": {
+        "building": "123",
+        "home": true,
+        "inCareOf": "string",
+        "postal": "M1M1M1",
+        "statement": false,
+        "streetName": "Kings Street",
+        "streetNumber": "100",
+        "apartmentSuit": "102",
+        "city": "Toronto",
+        "province": "ON",
+        "geographicArea": "string",
+        "apartmentSuiteType": "APT",
+        "apartmentSuiteNumber": "102",
+        "deliveryModeType": "GD",
+        "deliveryModeName": "string",
+        "deliveryInstallationType": "string",
+        "deliveryInstallationQualifier": "string",
+        "deliveryInstallationName": "string",
+        "deliveryModeIndicator": "string",
+        "deliveryInstallationIndicator": "string",
+        "extraDeliveryInfo": "string",
+        "functionTitleInfo": "string",
+        "deptGroupInfo": "string",
+        "floor": "2",
+        "notes": "string",
+        "country": "CA",
+        "description": "string",
+        "businessTelephoneNumber": "614-123-1234",
+        "homeTelephoneNumber": "614-123-1234",
+        "mobileTelephoneNumber": "614-123-1234",
+        "faxTelephoneNumber": "614-123-1234",
+        "postalManagementVerificationCodeOcif": "string",
+        "emailAddress": "test123@bmo.com",
+        "valid": true,
+        "physicalAddress": true,
+        "ruralAddress": true,
+        "foreign": true
+      },
+      "nameInfo": {
+        "firstName": "John",
+        "lastName": "Smith",
+        "middleName": "M",
+        "titlePrefix": "Mr."
+      },
+      "emailInfo": {
+        "emailAddress": "test123@bmo.com"
+      },
+      "homePhone": {
+        "countryCode": "1",
+        "areaCode": "416",
+        "localNumber": "5021234",
+        "extension": "123",
+        "fullPhoneNumber": "416-502-1234",
+        "networkExchange": "string",
+        "trunk": "string"
+      },
+      "cellPhone": {
+        "countryCode": "1",
+        "areaCode": "416",
+        "localNumber": "5021234",
+        "extension": "123",
+        "fullPhoneNumber": "416-502-1234",
+        "networkExchange": "string",
+        "trunk": "string"
+      },
+      "businessPhone": {
+        "countryCode": "1",
+        "areaCode": "416",
+        "localNumber": "5021234",
+        "extension": "123",
+        "fullPhoneNumber": "416-502-1234",
+        "networkExchange": "string",
+        "trunk": "string"
+      },
+      "servicePreferences": [
+        {
+          "type": "email",
+          "number": {
+            "countryCode": "string",
+            "areaCode": "string",
+            "localNumber": "string",
+            "extension": "string",
+            "fullPhoneNumber": "string"
+          },
+          "emailAddress": "test123@bmo.com",
+          "preferred": true,
+          "availability": {
+            "morning": true,
+            "afternoon": false,
+            "evening": false
+          }
+        }
+      ],
+      "warnings": [
+        {
+          "code": "string",
+          "warningMessage": "string"
+        }
+      ],
+      "individual": {
+        "dateOfBirth": "string",
+        "sin": "string",
+        "airMilesNumber": "string",
+        "primaryRelationship": "string",
+        "employeeOfBMO": "string",
+        "occupationCode2": "string",
+        "employmentType": "string",
+        "employmentTypeEcif": "string",
+        "occupationOther": "string",
+        "occupationCode": "string",
+        "officialLanguage": "string",
+        "deceasedFlag": "string",
+        "primaryCitizenshipCountry": "string",
+        "secondaryCitizenshipCountry": "string",
+        "employerName": "string",
+        "nonResidentStatus": true,
+        "employedSinceYear": "string",
+        "companyType": "string",
+        "companyTypeEcif": "string",
+        "sourceOfWealth": [
+          "string"
+        ],
+        "intendedNatureOfBusiness": [
+          "string"
+        ],
+        "dependentCount": "string",
+        "partyType": "string",
+        "ecifId": "string",
+        "housingStatus": "string"
+      },
+      "days": 2,
+      "servicePreference": {
+        "homeAvailability": "evening",
+        "mobileAvailability": "morning",
+        "businessAvailability": "morning, afternoon, evening",
+        "emailAvailability": "evening",
+        "homePreferred": "Preferred",
+        "mobilePreferred": "Preferred",
+        "businessPreferred": "Preferred",
+        "emailPreferred": "Preferred"
+      },
+      "occupationDetails": {
+        "occupation": "1008",
+        "occupationDescription": "string",
+        "intendedUse": [
+          100007,
+          100008
+        ],
+        "intendedUseStr": "Credit Cards",
+        "employmentStatus": "00",
+        "positionName": "string"
+      },
+      "employmentStatusList": [
+        {
+          "label": "string",
+          "value": "string",
+          "lable": "string"
+        }
+      ],
+      "occupations": [
+        {
+          "ecifCode": "string",
+          "ocifCode": "string",
+          "nameEn": "string",
+          "nameFr": "string",
+          "requireDescription": "string",
+          "positionMandatory": "string",
+          "position": [
+            {
+              "ecifCode": "string",
+              "nameEn": "string",
+              "nameFr": "string",
+              "requireDescription": "string",
+              "parentEcifCode": "string",
+              "parentOcifCode": "string",
+              "ocifCode": "string"
+            }
+          ]
+        }
+      ],
+      "nameChangeRequest": true,
+      "mfaEnabled": true,
+      "language": "en",
+      "allAccountsCount": 1,
+      "fax": {
+        "countryCode": "1",
+        "areaCode": "416",
+        "localNumber": "5021234",
+        "extension": "123",
+        "fullPhoneNumber": "416-502-1234",
+        "networkExchange": "string",
+        "trunk": "string"
+      }
+    }
+  }
+}

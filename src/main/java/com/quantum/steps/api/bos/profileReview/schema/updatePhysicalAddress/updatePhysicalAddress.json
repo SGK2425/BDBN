@@ -1,0 +1,74 @@
+{
+  "UpdatePhysicalAddressRs": {
+    "HdrRs": {
+      "callStatus": "string",
+      "hostName": "string",
+      "serverDate": "string",
+      "rqUID": "string",
+      "mfaDeviceToken": "string",
+      "mfaDeviceTokenExpire": 0
+    },
+    "BodyRs": {
+      "referenceNumber": "string",
+      "address": {
+        "building": "123",
+        "home": true,
+        "inCareOf": "string",
+        "postal": "M1M1M1",
+        "statement": false,
+        "streetName": "Kings Street",
+        "streetNumber": "100",
+        "apartmentSuit": "102",
+        "city": "Toronto",
+        "province": "ON",
+        "geographicArea": "string",
+        "apartmentSuiteType": "APT",
+        "apartmentSuiteNumber": "102",
+        "deliveryModeType": "GD",
+        "deliveryModeName": "string",
+        "deliveryInstallationType": "string",
+        "deliveryInstallationQualifier": "string",
+        "deliveryInstallationName": "string",
+        "deliveryModeIndicator": "string",
+        "deliveryInstallationIndicator": "string",
+        "extraDeliveryInfo": "string",
+        "functionTitleInfo": "string",
+        "deptGroupInfo": "string",
+        "floor": "2",
+        "notes": "string",
+        "country": "CA",
+        "description": "string",
+        "businessTelephoneNumber": {
+          "countryCode": "1",
+          "areaCode": "416",
+          "localNumber": "2783305",
+          "extension": "123"
+        },
+        "homeTelephoneNumber": {
+          "countryCode": "1",
+          "areaCode": "416",
+          "localNumber": "2783305",
+          "extension": "123"
+        },
+        "mobileTelephoneNumber": {
+          "countryCode": "1",
+          "areaCode": "416",
+          "localNumber": "2783305",
+          "extension": "123"
+        },
+        "faxTelephoneNumber": {
+          "countryCode": "1",
+          "areaCode": "416",
+          "localNumber": "2783305",
+          "extension": "123"
+        },
+        "postalManagementVerificationCodeOcif": "string",
+        "emailAddress": "test123@bmo.com",
+        "valid": true,
+        "physicalAddress": true,
+        "ruralAddress": true,
+        "foreign": true
+      }
+    }
+  }
+}

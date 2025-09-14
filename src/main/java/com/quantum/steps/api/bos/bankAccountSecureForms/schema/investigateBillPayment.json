@@ -1,0 +1,241 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1617639589.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "InvestigateBillPaymentRs"
+  ],
+  "properties": {
+    "InvestigateBillPaymentRs": {
+      "$id": "#root/InvestigateBillPaymentRs",
+      "title": "Investigatebillpaymentrs",
+      "type": "object",
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ],
+      "properties": {
+        "HdrRs": {
+          "$id": "#root/InvestigateBillPaymentRs/HdrRs",
+          "title": "Hdrrs",
+          "type": "object",
+          "required": [
+            "callStatus",
+            "hostName",
+            "serverDate",
+            "rqUID",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ],
+          "properties": {
+            "callStatus": {
+              "$id": "#root/InvestigateBillPaymentRs/HdrRs/callStatus",
+              "title": "Callstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "hostName": {
+              "$id": "#root/InvestigateBillPaymentRs/HdrRs/hostName",
+              "title": "Hostname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "serverDate": {
+              "$id": "#root/InvestigateBillPaymentRs/HdrRs/serverDate",
+              "title": "Serverdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "rqUID": {
+              "$id": "#root/InvestigateBillPaymentRs/HdrRs/rqUID",
+              "title": "Rquid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceToken": {
+              "$id": "#root/InvestigateBillPaymentRs/HdrRs/mfaDeviceToken",
+              "title": "Mfadevicetoken",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceTokenExpire": {
+              "$id": "#root/InvestigateBillPaymentRs/HdrRs/mfaDeviceTokenExpire",
+              "title": "Mfadevicetokenexpire",
+              "type": "integer",
+              "examples": [
+                0
+              ],
+              "default": 0
+            }
+          }
+        }
+      ,
+        "BodyRs": {
+          "$id": "#root/InvestigateBillPaymentRs/BodyRs",
+          "title": "Bodyrs",
+          "type": "object",
+          "required": [
+            "reference",
+            "paymentDate",
+            "paidFrom",
+            "paymentAmount",
+            "payee",
+            "purpose",
+            "additionalDetails",
+            "referenceNumber"
+          ],
+          "properties": {
+            "reference": {
+              "$id": "#root/InvestigateBillPaymentRs/BodyRs/reference",
+              "title": "Reference",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "111111"
+              ],
+              "pattern": "^.*$"
+            },
+            "paymentDate": {
+              "$id": "#root/InvestigateBillPaymentRs/BodyRs/paymentDate",
+              "title": "Paymentdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "03/01/2021"
+              ],
+              "pattern": "^.*$"
+            },
+            "paidFrom": {
+              "$id": "#root/InvestigateBillPaymentRs/BodyRs/paidFrom",
+              "title": "Paidfrom",
+              "type": "object",
+              "required": [
+                "accountName",
+                "accountNumber"
+              ],
+              "properties": {
+                "accountName": {
+                  "$id": "#root/InvestigateBillPaymentRs/BodyRs/paidFrom/accountName",
+                  "title": "Accountname",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "Chequing"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "accountNumber": {
+                  "$id": "#root/InvestigateBillPaymentRs/BodyRs/paidFrom/accountNumber",
+                  "title": "Accountnumber",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "0239 3996-687"
+                  ],
+                  "pattern": "^.*$"
+                }
+              }
+            }
+          ,
+            "paymentAmount": {
+              "$id": "#root/InvestigateBillPaymentRs/BodyRs/paymentAmount",
+              "title": "Paymentamount",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "1000"
+              ],
+              "pattern": "^.*$"
+            },
+            "payee": {
+              "$id": "#root/InvestigateBillPaymentRs/BodyRs/payee",
+              "title": "Payee",
+              "type": "object",
+              "required": [
+                "accountName",
+                "accountNumber"
+              ],
+              "properties": {
+                "accountName": {
+                  "$id": "#root/InvestigateBillPaymentRs/BodyRs/payee/accountName",
+                  "title": "Accountname",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "Chequing"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "accountNumber": {
+                  "$id": "#root/InvestigateBillPaymentRs/BodyRs/payee/accountNumber",
+                  "title": "Accountnumber",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "0239 3996-687"
+                  ],
+                  "pattern": "^.*$"
+                }
+              }
+            }
+          ,
+            "purpose": {
+              "$id": "#root/InvestigateBillPaymentRs/BodyRs/purpose",
+              "title": "Purpose",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Overpayment made to Same Payee"
+              ],
+              "pattern": "^.*$"
+            },
+            "additionalDetails": {
+              "$id": "#root/InvestigateBillPaymentRs/BodyRs/additionalDetails",
+              "title": "Additionaldetails",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Some additional details"
+              ],
+              "pattern": "^.*$"
+            },
+            "referenceNumber": {
+              "$id": "#root/InvestigateBillPaymentRs/BodyRs/referenceNumber",
+              "title": "Referencenumber",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "22222222"
+              ],
+              "pattern": "^.*$"
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "NodeRs": {
+    "HdrRs": {
+      "callStatus": "Error",
+      "hostName": "OLBAPP",
+      "rqUID": "REQ_3c84ec662f5d47ed",
+      "serverDate": "2022-03-29T15:30:04.575",
+      "mfaDeviceToken": "PMV6HO0qLv9FIEATpAx2f%2FvXj2Tn6%2BgP4Ev2Pu5CRH%2FNlfMH%2BuwEJMNj8TwKzEdXwnLprYXg16T%2FdGl2CelcWRIwt7bA%3D%3D",
+      "mfaDeviceTokenExpire": 365
+    },
+    "BodyRs": {
+      "errorList": [
+        {
+          "code": "CPR/BOS/109",
+          "errorMessage": "Failed to retrieve the contact info account details."
+        }
+      ]
+    }
+  }
+}

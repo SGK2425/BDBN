@@ -1,0 +1,3 @@
+Test: Automation ID
+LOCK0001
+LOCK0002

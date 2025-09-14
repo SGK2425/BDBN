@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "OrderChequeImageRs": {
+      "type": "object",
+      "properties": {
+        "BodyRs": {
+          "type": "object",
+          "properties": {
+            "accountIndex": {
+              "type": "string"
+            },
+            "referenceNumber": {
+              "type": "string"
+            },
+            "startChequeNumber": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "accountIndex",
+            "referenceNumber",
+            "startChequeNumber"
+          ]
+        },
+        "HdrRs": {
+          "type": "object",
+          "properties": {
+            "callStatus": {
+              "type": "string"
+            },
+            "hostName": {
+              "type": "string"
+            },
+            "mfaDeviceToken": {
+              "type": "string"
+            },
+            "mfaDeviceTokenExpire": {
+              "type": "integer"
+            },
+            "rqUID": {
+              "type": "string"
+            },
+            "serverDate": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "callStatus",
+            "hostName",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire",
+            "rqUID",
+            "serverDate"
+          ]
+        }
+      },
+      "required": [
+        "BodyRs",
+        "HdrRs"
+      ]
+    }
+  },
+  "required": [
+    "OrderChequeImageRs"
+  ]
+}

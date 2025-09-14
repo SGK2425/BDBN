@@ -1,0 +1,179 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1617635517.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "InterestRateRs"
+  ],
+  "properties": {
+    "InterestRateRs": {
+      "$id": "#root/InterestRateRs",
+      "title": "Interestraters",
+      "type": "object",
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ],
+      "properties": {
+        "HdrRs": {
+          "$id": "#root/InterestRateRs/HdrRs",
+          "title": "Hdrrs",
+          "type": "object",
+          "required": [
+            "callStatus",
+            "hostName",
+            "serverDate",
+            "rqUID",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ],
+          "properties": {
+            "callStatus": {
+              "$id": "#root/InterestRateRs/HdrRs/callStatus",
+              "title": "Callstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "hostName": {
+              "$id": "#root/InterestRateRs/HdrRs/hostName",
+              "title": "Hostname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "serverDate": {
+              "$id": "#root/InterestRateRs/HdrRs/serverDate",
+              "title": "Serverdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "rqUID": {
+              "$id": "#root/InterestRateRs/HdrRs/rqUID",
+              "title": "Rquid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceToken": {
+              "$id": "#root/InterestRateRs/HdrRs/mfaDeviceToken",
+              "title": "Mfadevicetoken",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceTokenExpire": {
+              "$id": "#root/InterestRateRs/HdrRs/mfaDeviceTokenExpire",
+              "title": "Mfadevicetokenexpire",
+              "type": "integer",
+              "examples": [
+                0
+              ],
+              "default": 0
+            }
+          }
+        }
+      ,
+        "BodyRs": {
+          "$id": "#root/InterestRateRs/BodyRs",
+          "title": "Bodyrs",
+          "type": "object",
+          "required": [
+            "product",
+            "term",
+            "frequency",
+            "contribution",
+            "rates",
+            "bonus"
+          ],
+          "properties": {
+            "product": {
+              "$id": "#root/InterestRateRs/BodyRs/product",
+              "title": "Product",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "BMO Cashable RateRiser® GIC"
+              ],
+              "pattern": "^.*$"
+            },
+            "term": {
+              "$id": "#root/InterestRateRs/BodyRs/term",
+              "title": "Term",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "1 Year"
+              ],
+              "pattern": "^.*$"
+            },
+            "frequency": {
+              "$id": "#root/InterestRateRs/BodyRs/frequency",
+              "title": "Frequency",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Annual Compound"
+              ],
+              "pattern": "^.*$"
+            },
+            "contribution": {
+              "$id": "#root/InterestRateRs/BodyRs/contribution",
+              "title": "Contribution",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "1000"
+              ],
+              "pattern": "^.*$"
+            },
+            "rates": {
+              "$id": "#root/InterestRateRs/BodyRs/rates",
+              "title": "Rates",
+              "type": "array",
+              "default": [],
+              "items":{
+                "$id": "#root/InterestRateRs/BodyRs/rates/items",
+                "title": "Items",
+                "type": "number",
+                "examples": [
+                  0.0
+                ],
+                "default": 0.0
+              }
+            },
+            "bonus": {
+              "$id": "#root/InterestRateRs/BodyRs/bonus",
+              "title": "Bonus",
+              "type": "number",
+              "examples": [
+                0.0
+              ],
+              "default": 0.0
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1617023938.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "IncreaseLimitRs"
+  ],
+  "properties": {
+    "IncreaseLimitRs": {
+      "$id": "#root/IncreaseLimitRs",
+      "title": "Increaselimitrs",
+      "type": "object",
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ],
+      "properties": {
+        "HdrRs": {
+          "$id": "#root/IncreaseLimitRs/HdrRs",
+          "title": "Hdrrs",
+          "type": "object",
+          "required": [
+            "callStatus",
+            "hostName",
+            "serverDate",
+            "rqUID",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ],
+          "properties": {
+            "callStatus": {
+              "$id": "#root/IncreaseLimitRs/HdrRs/callStatus",
+              "title": "Callstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "hostName": {
+              "$id": "#root/IncreaseLimitRs/HdrRs/hostName",
+              "title": "Hostname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "serverDate": {
+              "$id": "#root/IncreaseLimitRs/HdrRs/serverDate",
+              "title": "Serverdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "rqUID": {
+              "$id": "#root/IncreaseLimitRs/HdrRs/rqUID",
+              "title": "Rquid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceToken": {
+              "$id": "#root/IncreaseLimitRs/HdrRs/mfaDeviceToken",
+              "title": "Mfadevicetoken",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceTokenExpire": {
+              "$id": "#root/IncreaseLimitRs/HdrRs/mfaDeviceTokenExpire",
+              "title": "Mfadevicetokenexpire",
+              "type": "integer",
+              "examples": [
+                0
+              ],
+              "default": 0
+            }
+          }
+        }
+      ,
+        "BodyRs": {
+          "$id": "#root/IncreaseLimitRs/BodyRs",
+          "title": "Bodyrs",
+          "type": "object",
+          "required": [
+            "cardNumber",
+            "newLimit",
+            "housingStatus",
+            "rentOrMortgagePayment",
+            "employerName",
+            "years",
+            "months",
+            "occupation",
+            "employmentIncome",
+            "otherIncome",
+            "otherIncomeSource",
+            "referenceNumber"
+          ],
+          "properties": {
+            "cardNumber": {
+              "$id": "#root/IncreaseLimitRs/BodyRs/cardNumber",
+              "title": "Cardnumber",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "5524890000070383"
+              ],
+              "pattern": "^.*$"
+            },
+            "newLimit": {
+              "$id": "#root/IncreaseLimitRs/BodyRs/newLimit",
+              "title": "Newlimit",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "5000"
+              ],
+              "pattern": "^.*$"
+            },
+            "housingStatus": {
+              "$id": "#root/IncreaseLimitRs/BodyRs/housingStatus",
+              "title": "Housingstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Own"
+              ],
+              "pattern": "^.*$"
+            },
+            "rentOrMortgagePayment": {
+              "$id": "#root/IncreaseLimitRs/BodyRs/rentOrMortgagePayment",
+              "title": "Rentormortgagepayment",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "1000"
+              ],
+              "pattern": "^.*$"
+            },
+            "employerName": {
+              "$id": "#root/IncreaseLimitRs/BodyRs/employerName",
+              "title": "Employername",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "BMO"
+              ],
+              "pattern": "^.*$"
+            },
+            "years": {
+              "$id": "#root/IncreaseLimitRs/BodyRs/years",
+              "title": "Years",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "10"
+              ],
+              "pattern": "^.*$"
+            },
+            "months": {
+              "$id": "#root/IncreaseLimitRs/BodyRs/months",
+              "title": "Months",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "1"
+              ],
+              "pattern": "^.*$"
+            },
+            "occupation": {
+              "$id": "#root/IncreaseLimitRs/BodyRs/occupation",
+              "title": "Occupation",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Financial Advisor"
+              ],
+              "pattern": "^.*$"
+            },
+            "employmentIncome": {
+              "$id": "#root/IncreaseLimitRs/BodyRs/employmentIncome",
+              "title": "Employmentincome",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "4590"
+              ],
+              "pattern": "^.*$"
+            },
+            "otherIncome": {
+              "$id": "#root/IncreaseLimitRs/BodyRs/otherIncome",
+              "title": "Otherincome",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "2400"
+              ],
+              "pattern": "^.*$"
+            },
+            "otherIncomeSource": {
+              "$id": "#root/IncreaseLimitRs/BodyRs/otherIncomeSource",
+              "title": "Otherincomesource",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Rent from investment property"
+              ],
+              "pattern": "^.*$"
+            },
+            "referenceNumber": {
+              "$id": "#root/IncreaseLimitRs/BodyRs/referenceNumber",
+              "title": "Referencenumber",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}

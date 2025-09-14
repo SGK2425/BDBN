@@ -1,0 +1,384 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1617646430.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "PurchaseRRSPRs"
+  ],
+  "properties": {
+    "PurchaseRRSPRs": {
+      "$id": "#root/PurchaseRRSPRs",
+      "title": "Purchaserrsprs",
+      "type": "object",
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ],
+      "properties": {
+        "HdrRs": {
+          "$id": "#root/PurchaseRRSPRs/HdrRs",
+          "title": "Hdrrs",
+          "type": "object",
+          "required": [
+            "callStatus",
+            "hostName",
+            "serverDate",
+            "rqUID",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ],
+          "properties": {
+            "callStatus": {
+              "$id": "#root/PurchaseRRSPRs/HdrRs/callStatus",
+              "title": "Callstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "hostName": {
+              "$id": "#root/PurchaseRRSPRs/HdrRs/hostName",
+              "title": "Hostname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "serverDate": {
+              "$id": "#root/PurchaseRRSPRs/HdrRs/serverDate",
+              "title": "Serverdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "rqUID": {
+              "$id": "#root/PurchaseRRSPRs/HdrRs/rqUID",
+              "title": "Rquid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceToken": {
+              "$id": "#root/PurchaseRRSPRs/HdrRs/mfaDeviceToken",
+              "title": "Mfadevicetoken",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceTokenExpire": {
+              "$id": "#root/PurchaseRRSPRs/HdrRs/mfaDeviceTokenExpire",
+              "title": "Mfadevicetokenexpire",
+              "type": "integer",
+              "examples": [
+                0
+              ],
+              "default": 0
+            }
+          }
+        }
+      ,
+        "BodyRs": {
+          "$id": "#root/PurchaseRRSPRs/BodyRs",
+          "title": "Bodyrs",
+          "type": "object",
+          "required": [
+            "name",
+            "address",
+            "city",
+            "province",
+            "postalCode",
+            "homePhone",
+            "businessPhone",
+            "sin",
+            "dob",
+            "occupation",
+            "occupationDescription",
+            "employmentStatus",
+            "accountToDebit",
+            "contributeInExistingAccount",
+            "existingAccountNumber",
+            "coOwner",
+            "coOwnerFirstName",
+            "coOwnerLastName",
+            "coOwnerDob",
+            "coOwnerSin",
+            "product",
+            "term",
+            "frequency",
+            "contribution",
+            "referenceNumber"
+          ],
+          "properties": {
+            "name": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/name",
+              "title": "Name",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "John Wick"
+              ],
+              "pattern": "^.*$"
+            },
+            "address": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/address",
+              "title": "Address",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "4881 YONGE ST"
+              ],
+              "pattern": "^.*$"
+            },
+            "city": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/city",
+              "title": "City",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "NORTH YORK"
+              ],
+              "pattern": "^.*$"
+            },
+            "province": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/province",
+              "title": "Province",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "ON"
+              ],
+              "pattern": "^.*$"
+            },
+            "postalCode": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/postalCode",
+              "title": "Postalcode",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "M2N5X3"
+              ],
+              "pattern": "^.*$"
+            },
+            "homePhone": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/homePhone",
+              "title": "Homephone",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "222-989-8989"
+              ],
+              "pattern": "^.*$"
+            },
+            "businessPhone": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/businessPhone",
+              "title": "Businessphone",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "900-549-0935"
+              ],
+              "pattern": "^.*$"
+            },
+            "sin": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/sin",
+              "title": "Sin",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "784 113 284"
+              ],
+              "pattern": "^.*$"
+            },
+            "dob": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/dob",
+              "title": "Dob",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "11-11-1958"
+              ],
+              "pattern": "^.*$"
+            },
+            "occupation": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/occupation",
+              "title": "Occupation",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Clergy"
+              ],
+              "pattern": "^.*$"
+            },
+            "occupationDescription": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/occupationDescription",
+              "title": "Occupationdescription",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Office Job"
+              ],
+              "pattern": "^.*$"
+            },
+            "employmentStatus": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/employmentStatus",
+              "title": "Employmentstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Full-time"
+              ],
+              "pattern": "^.*$"
+            },
+            "accountToDebit": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/accountToDebit",
+              "title": "Accounttodebit",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "0239 3996-687"
+              ],
+              "pattern": "^.*$"
+            },
+            "contributeInExistingAccount": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/contributeInExistingAccount",
+              "title": "Contributeinexistingaccount",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "new"
+              ],
+              "pattern": "^.*$"
+            },
+            "existingAccountNumber": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/existingAccountNumber",
+              "title": "Existingaccountnumber",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "0239 3996-687"
+              ],
+              "pattern": "^.*$"
+            },
+            "coOwner": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/coOwner",
+              "title": "Coowner",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "yes"
+              ],
+              "pattern": "^.*$"
+            },
+            "coOwnerFirstName": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/coOwnerFirstName",
+              "title": "Coownerfirstname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Helen"
+              ],
+              "pattern": "^.*$"
+            },
+            "coOwnerLastName": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/coOwnerLastName",
+              "title": "Coownerlastname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Wick"
+              ],
+              "pattern": "^.*$"
+            },
+            "coOwnerDob": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/coOwnerDob",
+              "title": "Coownerdob",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "10-4-1951"
+              ],
+              "pattern": "^.*$"
+            },
+            "coOwnerSin": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/coOwnerSin",
+              "title": "Coownersin",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "999 999 998"
+              ],
+              "pattern": "^.*$"
+            },
+            "product": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/product",
+              "title": "Product",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "BMO Cashable RateRiser&reg; GIC"
+              ],
+              "pattern": "^.*$"
+            },
+            "term": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/term",
+              "title": "Term",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "1 Year"
+              ],
+              "pattern": "^.*$"
+            },
+            "frequency": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/frequency",
+              "title": "Frequency",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Annual Compound"
+              ],
+              "pattern": "^.*$"
+            },
+            "contribution": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/contribution",
+              "title": "Contribution",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "1000.0"
+              ],
+              "pattern": "^.*$"
+            },
+            "referenceNumber": {
+              "$id": "#root/PurchaseRRSPRs/BodyRs/referenceNumber",
+              "title": "Referencenumber",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}

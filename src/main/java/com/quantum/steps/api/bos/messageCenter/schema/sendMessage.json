@@ -1,0 +1,100 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "SendMessageRs": {
+      "type": "object",
+      "properties": {
+        "HdrRq": {
+          "type": "object",
+          "properties": {
+            "ver": {
+              "type": "string"
+            },
+            "channelType": {
+              "type": "string"
+            },
+            "mobileSdkData": {
+              "type": "string"
+            },
+            "appName": {
+              "type": "string"
+            },
+            "hostName": {
+              "type": "string"
+            },
+            "clientDate": {
+              "type": "string"
+            },
+            "rqUID": {
+              "type": "string"
+            },
+            "clientSessionID": {
+              "type": "string"
+            },
+            "clientIP": {
+              "type": "string"
+            },
+            "userAgent": {
+              "type": "string"
+            },
+            "bmoAppVer": {
+              "type": "string"
+            },
+            "mfaDeviceToken": {
+              "type": "string"
+            },
+            "mfaDevicePrint": {
+              "type": "string"
+            },
+            "deviceType": {
+              "type": "string"
+            },
+            "deviceModel": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "ver",
+            "channelType",
+            "mobileSdkData",
+            "appName",
+            "hostName",
+            "clientDate",
+            "rqUID",
+            "clientSessionID",
+            "clientIP",
+            "userAgent",
+            "bmoAppVer",
+            "mfaDeviceToken",
+            "mfaDevicePrint",
+            "deviceType",
+            "deviceModel"
+          ]
+        },
+        "BodyRq": {
+          "type": "object",
+          "properties": {
+            "message": {
+              "type": "string"
+            },
+            "referenceNumber": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "message",
+            "referenceNumber"
+          ]
+        }
+      },
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ]
+    }
+  },
+  "required": [
+    "SendMessageRs"
+  ]
+}

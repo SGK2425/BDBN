@@ -1,0 +1,132 @@
+{
+  "GetProfileInfoRs": {
+    "HdrRs": {
+      "callStatus": "string",
+      "hostName": "string",
+      "serverDate": "string",
+      "rqUID": "string",
+      "mfaDeviceToken": "string",
+      "mfaDeviceTokenExpire": 0
+    },
+    "BodyRs": {
+      "hasAlertProfile": true,
+      "accountCheckboxes": [
+        "string"
+      ],
+      "rdspAccountCheckboxes": [
+        "string"
+      ],
+      "tfsaAccountCheckboxes": [
+        "string"
+      ],
+      "occupationDetails": {
+        "occupation": "1008",
+        "occupationDescription": "string",
+        "intendedUse": [
+          100007,
+          100008
+        ],
+        "intendedUseStr": "Credit Cards",
+        "employmentStatus": "00",
+        "positionName": "string"
+      },
+      "language": "string",
+      "updatableAccountList": [
+        {
+          "accountGroup": [
+            {}
+          ],
+          "name": "string"
+        }
+      ],
+      "secondaryCardList": [
+        {
+          "expiryDate": "2021-07-22T13:17:31.424Z",
+          "openDate": "2021-07-22T13:17:31.424Z",
+          "cardType": "string",
+          "populatedByOwner": true,
+          "accessType": "string",
+          "custId": "string",
+          "lockUnlockStatus": "string",
+          "cardMailerServiceFailure": true,
+          "cardReceiptVerifyInd": "string",
+          "tsysAddress": "string",
+          "customerName": "string",
+          "customerTypeForManageCard": "string",
+          "lastIssueDate": "2021-07-22T13:17:31.424Z",
+          "creditCardIssueType": "DEFAULT",
+          "cardReplacementInProgress": true,
+          "lastReqReason": "string",
+          "lastDeliveryMethod": "string",
+          "cardReplacedRecently": true,
+          "rewardDetails": {
+            "cardNumber": "string",
+            "tpc": "string",
+            "cpc": "string",
+            "regionCode": "string",
+            "planCode": "string",
+            "rewardProgramName": "string",
+            "cashBalance": "string",
+            "airMilesCashBalance": "string",
+            "clubRewardsBalance": "string",
+            "dreamBalance": "string",
+            "milesEarned": "string",
+            "redeemLink": "string",
+            "featureLink": "string",
+            "spcLink": "string",
+            "isSPCPlan": "string",
+            "rewardBalance": "string",
+            "rewardPointsEarned": "string",
+            "rewardPointsRedeemed": "string",
+            "hasLoungeKey": "string",
+            "findLoungeLink": "string",
+            "cashEarned": "string",
+            "cashRedeemed": "string",
+            "displayRedeemLink": true,
+            "locale": {
+              "script": "string",
+              "country": "string",
+              "variant": "string",
+              "extensionKeys": [
+                "string"
+              ],
+              "unicodeLocaleAttributes": [
+                "string"
+              ],
+              "unicodeLocaleKeys": [
+                "string"
+              ],
+              "iso3Language": "string",
+              "iso3Country": "string",
+              "displayLanguage": "string",
+              "displayScript": "string",
+              "displayCountry": "string",
+              "displayVariant": "string",
+              "displayName": "string",
+              "language": "string"
+            },
+            "debitCode": {
+              "index": "string",
+              "name": "string",
+              "description": "string",
+              "indicator": "string"
+            },
+            "error": "string",
+            "message": "string",
+            "rewardCurrentBalance": "string",
+            "eligibleForRewards": true,
+            "arq": "string"
+          },
+          "clientId": "string",
+          "creditCardEligibleInManageCard": true,
+          "validForSecurityReport": true,
+          "eligibleForReplacement": true,
+          "eligibleForRewards": true,
+          "eligibleForSSORewards": true
+        }
+      ],
+      "secondaryCardExist": true,
+      "primaryPhysicalAddress": true
+    }
+  }
+}

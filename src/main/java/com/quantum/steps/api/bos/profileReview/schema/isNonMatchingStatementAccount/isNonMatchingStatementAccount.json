@@ -1,0 +1,16 @@
+{
+  "isNonMatchingStatementAccountRs": {
+    "HdrRs": {
+      "callStatus": "string",
+      "hostName": "string",
+      "serverDate": "string",
+      "rqUID": "string",
+      "mfaDeviceToken": "string",
+      "mfaDeviceTokenExpire": 0
+    },
+    "BodyRs": {
+      "status": false,
+      "statusDescription": "There is not any non matching statement account."
+    }
+  }
+}

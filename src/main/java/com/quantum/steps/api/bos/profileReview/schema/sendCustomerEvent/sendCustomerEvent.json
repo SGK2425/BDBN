@@ -1,0 +1,15 @@
+{
+  "SendCustomerEventRs": {
+    "HdrRs": {
+      "callStatus": "string",
+      "hostName": "string",
+      "serverDate": "string",
+      "rqUID": "string",
+      "mfaDeviceToken": "string",
+      "mfaDeviceTokenExpire": 0
+    },
+    "BodyRs": {
+      "status": "success"
+    }
+  }
+}

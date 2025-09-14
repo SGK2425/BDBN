@@ -1,0 +1,44 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "TransferCrossCurrencyCreditAcctRs": {
+      "type": "object",
+      "properties": {
+        "HdrRs": {
+          "type": "object",
+          "properties": {
+            "callStatus": {
+              "type": "string"
+            },
+            "hostName": {
+              "type": "string"
+            },
+            "serverDate": {
+              "type": "string"
+            },
+            "rqUID": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "callStatus",
+            "hostName",
+            "serverDate",
+            "rqUID"
+          ]
+        },
+        "BodyRs": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ]
+    }
+  },
+  "required": [
+    "TransferCrossCurrencyCreditAcctRs"
+  ]
+}

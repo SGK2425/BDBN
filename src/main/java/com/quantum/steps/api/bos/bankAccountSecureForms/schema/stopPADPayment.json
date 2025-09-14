@@ -1,0 +1,208 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1617639990.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "StopPADPaymentRs"
+  ],
+  "properties": {
+    "StopPADPaymentRs": {
+      "$id": "#root/StopPADPaymentRs",
+      "title": "Stoppadpaymentrs",
+      "type": "object",
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ],
+      "properties": {
+        "HdrRs": {
+          "$id": "#root/StopPADPaymentRs/HdrRs",
+          "title": "Hdrrs",
+          "type": "object",
+          "required": [
+            "callStatus",
+            "hostName",
+            "serverDate",
+            "rqUID",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ],
+          "properties": {
+            "callStatus": {
+              "$id": "#root/StopPADPaymentRs/HdrRs/callStatus",
+              "title": "Callstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "hostName": {
+              "$id": "#root/StopPADPaymentRs/HdrRs/hostName",
+              "title": "Hostname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "serverDate": {
+              "$id": "#root/StopPADPaymentRs/HdrRs/serverDate",
+              "title": "Serverdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "rqUID": {
+              "$id": "#root/StopPADPaymentRs/HdrRs/rqUID",
+              "title": "Rquid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceToken": {
+              "$id": "#root/StopPADPaymentRs/HdrRs/mfaDeviceToken",
+              "title": "Mfadevicetoken",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceTokenExpire": {
+              "$id": "#root/StopPADPaymentRs/HdrRs/mfaDeviceTokenExpire",
+              "title": "Mfadevicetokenexpire",
+              "type": "integer",
+              "examples": [
+                0
+              ],
+              "default": 0
+            }
+          }
+        }
+      ,
+        "BodyRs": {
+          "$id": "#root/StopPADPaymentRs/BodyRs",
+          "title": "Bodyrs",
+          "type": "object",
+          "required": [
+            "date",
+            "payeeName",
+            "amount",
+            "frequency",
+            "numberOfPayments",
+            "account",
+            "referenceNumber"
+          ],
+          "properties": {
+            "date": {
+              "$id": "#root/StopPADPaymentRs/BodyRs/date",
+              "title": "Date",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "MM/DD/YY"
+              ],
+              "pattern": "^.*$"
+            },
+            "payeeName": {
+              "$id": "#root/StopPADPaymentRs/BodyRs/payeeName",
+              "title": "Payeename",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Bank of Montreal"
+              ],
+              "pattern": "^.*$"
+            },
+            "amount": {
+              "$id": "#root/StopPADPaymentRs/BodyRs/amount",
+              "title": "Amount",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "30.0"
+              ],
+              "pattern": "^.*$"
+            },
+            "frequency": {
+              "$id": "#root/StopPADPaymentRs/BodyRs/frequency",
+              "title": "Frequency",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "weekly"
+              ],
+              "pattern": "^.*$"
+            },
+            "numberOfPayments": {
+              "$id": "#root/StopPADPaymentRs/BodyRs/numberOfPayments",
+              "title": "Numberofpayments",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "1"
+              ],
+              "pattern": "^.*$"
+            },
+            "account": {
+              "$id": "#root/StopPADPaymentRs/BodyRs/account",
+              "title": "Account",
+              "type": "object",
+              "required": [
+                "accountName",
+                "accountNumber"
+              ],
+              "properties": {
+                "accountName": {
+                  "$id": "#root/StopPADPaymentRs/BodyRs/account/accountName",
+                  "title": "Accountname",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "Chequing"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "accountNumber": {
+                  "$id": "#root/StopPADPaymentRs/BodyRs/account/accountNumber",
+                  "title": "Accountnumber",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "0239 3996-687"
+                  ],
+                  "pattern": "^.*$"
+                }
+              }
+            }
+          ,
+            "referenceNumber": {
+              "$id": "#root/StopPADPaymentRs/BodyRs/referenceNumber",
+              "title": "Referencenumber",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}

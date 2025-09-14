@@ -1,0 +1,208 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1617639732.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "StopSingleChequePaymentRs"
+  ],
+  "properties": {
+    "StopSingleChequePaymentRs": {
+      "$id": "#root/StopSingleChequePaymentRs",
+      "title": "Stopsinglechequepaymentrs",
+      "type": "object",
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ],
+      "properties": {
+        "HdrRs": {
+          "$id": "#root/StopSingleChequePaymentRs/HdrRs",
+          "title": "Hdrrs",
+          "type": "object",
+          "required": [
+            "callStatus",
+            "hostName",
+            "serverDate",
+            "rqUID",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ],
+          "properties": {
+            "callStatus": {
+              "$id": "#root/StopSingleChequePaymentRs/HdrRs/callStatus",
+              "title": "Callstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "hostName": {
+              "$id": "#root/StopSingleChequePaymentRs/HdrRs/hostName",
+              "title": "Hostname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "serverDate": {
+              "$id": "#root/StopSingleChequePaymentRs/HdrRs/serverDate",
+              "title": "Serverdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "rqUID": {
+              "$id": "#root/StopSingleChequePaymentRs/HdrRs/rqUID",
+              "title": "Rquid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceToken": {
+              "$id": "#root/StopSingleChequePaymentRs/HdrRs/mfaDeviceToken",
+              "title": "Mfadevicetoken",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceTokenExpire": {
+              "$id": "#root/StopSingleChequePaymentRs/HdrRs/mfaDeviceTokenExpire",
+              "title": "Mfadevicetokenexpire",
+              "type": "integer",
+              "examples": [
+                0
+              ],
+              "default": 0
+            }
+          }
+        }
+      ,
+        "BodyRs": {
+          "$id": "#root/StopSingleChequePaymentRs/BodyRs",
+          "title": "Bodyrs",
+          "type": "object",
+          "required": [
+            "chequeDate",
+            "account",
+            "chequeNumber",
+            "amount",
+            "unknownFlag",
+            "payeeName",
+            "referenceNumber"
+          ],
+          "properties": {
+            "chequeDate": {
+              "$id": "#root/StopSingleChequePaymentRs/BodyRs/chequeDate",
+              "title": "Chequedate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "MM/DD/YY"
+              ],
+              "pattern": "^.*$"
+            },
+            "account": {
+              "$id": "#root/StopSingleChequePaymentRs/BodyRs/account",
+              "title": "Account",
+              "type": "object",
+              "required": [
+                "accountName",
+                "accountNumber"
+              ],
+              "properties": {
+                "accountName": {
+                  "$id": "#root/StopSingleChequePaymentRs/BodyRs/account/accountName",
+                  "title": "Accountname",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "Chequing"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "accountNumber": {
+                  "$id": "#root/StopSingleChequePaymentRs/BodyRs/account/accountNumber",
+                  "title": "Accountnumber",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "0239 3996-687"
+                  ],
+                  "pattern": "^.*$"
+                }
+              }
+            }
+          ,
+            "chequeNumber": {
+              "$id": "#root/StopSingleChequePaymentRs/BodyRs/chequeNumber",
+              "title": "Chequenumber",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "1"
+              ],
+              "pattern": "^.*$"
+            },
+            "amount": {
+              "$id": "#root/StopSingleChequePaymentRs/BodyRs/amount",
+              "title": "Amount",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "300.0"
+              ],
+              "pattern": "^.*$"
+            },
+            "unknownFlag": {
+              "$id": "#root/StopSingleChequePaymentRs/BodyRs/unknownFlag",
+              "title": "Unknownflag",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "no"
+              ],
+              "pattern": "^.*$"
+            },
+            "payeeName": {
+              "$id": "#root/StopSingleChequePaymentRs/BodyRs/payeeName",
+              "title": "Payeename",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Bank of Montreal"
+              ],
+              "pattern": "^.*$"
+            },
+            "referenceNumber": {
+              "$id": "#root/StopSingleChequePaymentRs/BodyRs/referenceNumber",
+              "title": "Referencenumber",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}

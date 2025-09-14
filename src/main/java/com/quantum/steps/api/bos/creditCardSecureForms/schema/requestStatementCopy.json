@@ -1,0 +1,214 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1617652889.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "RequestStatementCopyRs"
+  ],
+  "properties": {
+    "RequestStatementCopyRs": {
+      "$id": "#root/RequestStatementCopyRs",
+      "title": "RequestStatementCopyRs",
+      "type": "object",
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ],
+      "properties": {
+        "HdrRs": {
+          "$id": "#root/RequestStatementCopyRs/HdrRs",
+          "title": "Hdrrs",
+          "type": "object",
+          "required": [
+            "callStatus",
+            "hostName",
+            "serverDate",
+            "rqUID",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ],
+          "properties": {
+            "callStatus": {
+              "$id": "#root/RequestStatementCopyRs/HdrRs/callStatus",
+              "title": "Callstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "hostName": {
+              "$id": "#root/RequestStatementCopyRs/HdrRs/hostName",
+              "title": "Hostname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "serverDate": {
+              "$id": "#root/RequestStatementCopyRs/HdrRs/serverDate",
+              "title": "Serverdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "rqUID": {
+              "$id": "#root/RequestStatementCopyRs/HdrRs/rqUID",
+              "title": "Rquid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceToken": {
+              "$id": "#root/RequestStatementCopyRs/HdrRs/mfaDeviceToken",
+              "title": "Mfadevicetoken",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceTokenExpire": {
+              "$id": "#root/RequestStatementCopyRs/HdrRs/mfaDeviceTokenExpire",
+              "title": "Mfadevicetokenexpire",
+              "type": "integer",
+              "examples": [
+                0
+              ],
+              "default": 0
+            }
+          }
+        }
+      ,
+        "BodyRs": {
+          "$id": "#root/RequestStatementCopyRs/BodyRs",
+          "title": "Bodyrs",
+          "type": "object",
+          "required": [
+            "cardNumber",
+            "feeAmount",
+            "type",
+            "statementDates",
+            "addressType",
+            "address",
+            "referenceNumber"
+          ],
+          "properties": {
+            "cardNumber": {
+              "$id": "#root/RequestStatementCopyRs/BodyRs/cardNumber",
+              "title": "Cardnumber",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "5524890000070383"
+              ],
+              "pattern": "^.*$"
+            },
+            "feeAmount": {
+              "$id": "#root/RequestStatementCopyRs/BodyRs/feeAmount",
+              "title": "Feeamount",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "10"
+              ],
+              "pattern": "^.*$"
+            },
+            "type": {
+              "$id": "#root/RequestStatementCopyRs/BodyRs/type",
+              "title": "Type",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "INDIVIDUAL"
+              ],
+              "pattern": "^.*$"
+            },
+            "statementDates": {
+              "$id": "#root/RequestStatementCopyRs/BodyRs/statementDates",
+              "title": "Statementdates",
+              "type": "array",
+              "default": [],
+              "items":{
+                "$id": "#root/RequestStatementCopyRs/BodyRs/statementDates/items",
+                "title": "Items",
+                "type": "object",
+                "required": [
+                  "year",
+                  "month"
+                ],
+                "properties": {
+                  "year": {
+                    "$id": "#root/RequestStatementCopyRs/BodyRs/statementDates/items/year",
+                    "title": "Year",
+                    "type": "integer",
+                    "default": "",
+                    "examples": [
+                      2020
+                    ],
+                    "pattern": "^.*$"
+                  },
+                  "month": {
+                    "$id": "#root/RequestStatementCopyRs/BodyRs/statementDates/items/month",
+                    "title": "Month",
+                    "type": "integer",
+                    "default": "",
+                    "examples": [
+                      7
+                    ],
+                    "pattern": "^.*$"
+                  }
+                }
+              }
+
+            },
+            "addressType": {
+              "$id": "#root/RequestStatementCopyRs/BodyRs/addressType",
+              "title": "Addresstype",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "HOME"
+              ],
+              "pattern": "^.*$"
+            },
+            "address": {
+              "$id": "#root/RequestStatementCopyRs/BodyRs/address",
+              "title": "Address",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "100 King St W, Toronto, ON M5X 1A3"
+              ],
+              "pattern": "^.*$"
+            },
+            "referenceNumber": {
+              "$id": "#root/RequestStatementCopyRs/BodyRs/referenceNumber",
+              "title": "Referencenumber",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "string"
+              ],
+              "pattern": "^.*$"
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}

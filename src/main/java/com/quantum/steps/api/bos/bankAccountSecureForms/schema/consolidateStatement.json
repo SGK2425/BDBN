@@ -1,0 +1,192 @@
+{
+  "definitions": {},
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/object1617216209.json",
+  "title": "Root",
+  "type": "object",
+  "required": [
+    "ConsolidateStatementRs"
+  ],
+  "properties": {
+    "ConsolidateStatementRs": {
+      "$id": "#root/ConsolidateStatementRs",
+      "title": "Consolidatestatementrs",
+      "type": "object",
+      "required": [
+        "HdrRs",
+        "BodyRs"
+      ],
+      "properties": {
+        "HdrRs": {
+          "$id": "#root/ConsolidateStatementRs/HdrRs",
+          "title": "Hdrrs",
+          "type": "object",
+          "required": [
+            "callStatus",
+            "hostName",
+            "rqUID",
+            "serverDate",
+            "mfaDeviceToken",
+            "mfaDeviceTokenExpire"
+          ],
+          "properties": {
+            "callStatus": {
+              "$id": "#root/ConsolidateStatementRs/HdrRs/callStatus",
+              "title": "Callstatus",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "Success"
+              ],
+              "pattern": "^.*$"
+            },
+            "hostName": {
+              "$id": "#root/ConsolidateStatementRs/HdrRs/hostName",
+              "title": "Hostname",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "OLBAPP"
+              ],
+              "pattern": "^.*$"
+            },
+            "rqUID": {
+              "$id": "#root/ConsolidateStatementRs/HdrRs/rqUID",
+              "title": "Rquid",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "82AA6A8A15C6"
+              ],
+              "pattern": "^.*$"
+            },
+            "serverDate": {
+              "$id": "#root/ConsolidateStatementRs/HdrRs/serverDate",
+              "title": "Serverdate",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "2021-03-31T14:42:45.231"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceToken": {
+              "$id": "#root/ConsolidateStatementRs/HdrRs/mfaDeviceToken",
+              "title": "Mfadevicetoken",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "PMV6GYAQbY9foEknx7wEICUyioHoBjtsQE3SOgr0vhg3hOcd%2Fd%2BJ5S4uX7%2BPcpZUn690kWON%2FOux9%2BxNoAav50bFLliQ%3D%3D"
+              ],
+              "pattern": "^.*$"
+            },
+            "mfaDeviceTokenExpire": {
+              "$id": "#root/ConsolidateStatementRs/HdrRs/mfaDeviceTokenExpire",
+              "title": "Mfadevicetokenexpire",
+              "type": "integer",
+              "examples": [
+                365
+              ],
+              "default": 0
+            }
+          }
+        }
+      ,
+        "BodyRs": {
+          "$id": "#root/ConsolidateStatementRs/BodyRs",
+          "title": "Bodyrs",
+          "type": "object",
+          "required": [
+            "mainAccount",
+            "selectedAccount",
+            "referenceNumber"
+          ],
+          "properties": {
+            "mainAccount": {
+              "$id": "#root/ConsolidateStatementRs/BodyRs/mainAccount",
+              "title": "Mainaccount",
+              "type": "object",
+              "required": [
+                "accountName",
+                "accountNumber"
+              ],
+              "properties": {
+                "accountName": {
+                  "$id": "#root/ConsolidateStatementRs/BodyRs/mainAccount/accountName",
+                  "title": "Accountname",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "Chequing"
+                  ],
+                  "pattern": "^.*$"
+                },
+                "accountNumber": {
+                  "$id": "#root/ConsolidateStatementRs/BodyRs/mainAccount/accountNumber",
+                  "title": "Accountnumber",
+                  "type": "string",
+                  "default": "",
+                  "examples": [
+                    "02393996687"
+                  ],
+                  "pattern": "^.*$"
+                }
+              }
+            }
+          ,
+            "selectedAccount": {
+              "$id": "#root/ConsolidateStatementRs/BodyRs/selectedAccount",
+              "title": "Selectedaccount",
+              "type": "array",
+              "default": [],
+              "items":{
+                "$id": "#root/ConsolidateStatementRs/BodyRs/selectedAccount/items",
+                "title": "Items",
+                "type": "object",
+                "required": [
+                  "accountName",
+                  "accountNumber"
+                ],
+                "properties": {
+                  "accountName": {
+                    "$id": "#root/ConsolidateStatementRs/BodyRs/selectedAccount/items/accountName",
+                    "title": "Accountname",
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "Savings"
+                    ],
+                    "pattern": "^.*$"
+                  },
+                  "accountNumber": {
+                    "$id": "#root/ConsolidateStatementRs/BodyRs/selectedAccount/items/accountNumber",
+                    "title": "Accountnumber",
+                    "type": "string",
+                    "default": "",
+                    "examples": [
+                      "02398994154"
+                    ],
+                    "pattern": "^.*$"
+                  }
+                }
+              }
+
+            },
+            "referenceNumber": {
+              "$id": "#root/ConsolidateStatementRs/BodyRs/referenceNumber",
+              "title": "Referencenumber",
+              "type": "string",
+              "default": "",
+              "examples": [
+                "2051727"
+              ],
+              "pattern": "^.*$"
+            }
+          }
+        }
+
+      }
+    }
+
+  }
+}

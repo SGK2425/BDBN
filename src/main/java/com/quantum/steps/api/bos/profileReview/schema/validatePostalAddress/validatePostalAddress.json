@@ -1,0 +1,55 @@
+{
+  "ValidatePostalAddressRs": {
+    "HdrRs": {
+      "callStatus": "string",
+      "hostName": "string",
+      "serverDate": "string",
+      "rqUID": "string",
+      "mfaDeviceToken": "string",
+      "mfaDeviceTokenExpire": 0
+    },
+    "BodyRs": {
+      "resultCode": 1000,
+      "suggestedAddress": {
+        "building": "123",
+        "home": true,
+        "inCareOf": "string",
+        "postal": "M1M1M1",
+        "statement": false,
+        "streetName": "Kings Street",
+        "streetNumber": "100",
+        "apartmentSuit": "102",
+        "city": "Toronto",
+        "province": "ON",
+        "geographicArea": "string",
+        "apartmentSuiteType": "APT",
+        "apartmentSuiteNumber": "102",
+        "deliveryModeType": "GD",
+        "deliveryModeName": "string",
+        "deliveryInstallationType": "string",
+        "deliveryInstallationQualifier": "string",
+        "deliveryInstallationName": "string",
+        "deliveryModeIndicator": "string",
+        "deliveryInstallationIndicator": "string",
+        "extraDeliveryInfo": "string",
+        "functionTitleInfo": "string",
+        "deptGroupInfo": "string",
+        "floor": "2",
+        "notes": "string",
+        "country": "CA",
+        "description": "string",
+        "businessTelephoneNumber": "614-123-1234",
+        "homeTelephoneNumber": "614-123-1234",
+        "mobileTelephoneNumber": "614-123-1234",
+        "faxTelephoneNumber": "614-123-1234",
+        "postalManagementVerificationCodeOcif": "string",
+        "emailAddress": "test123@bmo.com",
+        "valid": true,
+        "physicalAddress": true,
+        "ruralAddress": true,
+        "foreign": true
+      },
+      "amlcompliant": true
+    }
+  }
+}
