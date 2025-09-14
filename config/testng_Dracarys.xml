@@ -1,0 +1,14 @@
+<!--This testNG file should be used only while creating a dynamic execution based on parameters passed via the Bamboo Plan.
+Class 'CreateTestNG.java' has a single test that would trigger the creation and execution of the dynamic testNG file.
+It would also identify the Perfecto Cloud devices that are available for execution.
+Created by - Roland Castelino on 10th Sep 2019
+-->
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="One true TestNG to rule them all" verbose="0" parallel="tests">
+
+    <test name="Original Base TestNG" enabled="true">
+        <classes>
+            <class name="com.quantum.steps.CreateTestNG"/>
+        </classes>
+    </test>
+</suite>

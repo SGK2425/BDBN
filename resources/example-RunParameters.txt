@@ -1,0 +1,81 @@
+Examples of run parameters to be set via Local IDE or Bamboo plan
+===========================================================================
+mobile app
+===========================================================================
+-ea
+-Dtags="Regression-SendMoney"                                   - Annotations from feature files
+-DtestNames="Regression Tests"                                  - Type of execution, any name
+-DdeviceCount="1"                                               - # of devices to be used for execution.
+-Dos="android"                                                  - OS name [android, ios, windows, mac]
+-DosVersion="9,10"                                              - preferred OS version
+-DappPath="PUBLIC:PaySomebody/Apps/QABuild/"                    - Perfecto repository path to installable build
+-DappName="AndroidMOBQA.apk"                                    - name of installable build Perfecto repository
+-DperfectoDeviceID="39B1EC297710061B"                           - Perfecto device ID assigned to team.
+-DresourceFile=""                                               - resource path.
+-DignoreDevices="CE12160CC31C70510C"                            - Perfecto devices to ignore
+-DtestData="5007660000089709/Password1!/03357700441"            - test data format: <test card>/<password><account number - optional>. Comma separated if multiple sets of data
+-DuseAPI="true"                                                 - true if use API else false
+-DtestSIT_Env="SIT2"                                            - SIT environment to be used
+-Dlanguage="EN"                                                 - EN: English. FR: French
+-Dtoken=""                                                      - Perfecto security token
+
+===========================================================================
+mobile web on mobile
+===========================================================================
+-ea
+-Dtags="Regression-RequestMoney"                                - Annotations from feature files
+-DtestNames="Regression Tests"                                  - Type of execution, any name
+-DdeviceCount="3"                                               - # of devices to be used for execution.
+-Dos="android"                                                  - OS name [android, ios, windows, mac]
+-DosVersion="9,10"                                              - preferred OS version
+-DperfectoDeviceID="39B1EC297710061B"                           - Perfecto device ID assigned to team.
+-DignoreDevices="CE12160CC31C70510C"                            - Perfecto devices to ignore
+-Durl="https://mob1.qa.bmo.com"                                 - mob web url
+-DtestSIT_Env="SIT2"                                            - SIT environment to be used
+-DtestData="5007660000089709/Password1!/03357700441"            - test data format: <test card>/<password><account number - optional>. Comma separated if multiple sets of data
+-DresourceFile=""                                               - resource path.
+-DuseAPI="true"                                                 - true if use API else false
+-Dlanguage="EN"                                                 - EN: English. FR: French
+-Dtoken=""                                                      - Perfecto security token
+
+
+===========================================================================
+mweb on desktop
+===========================================================================
+-ea
+-Dtags="Prod-SendMoney"                                         - Annotations from feature files
+-DtestNames="Regression Tests"                                  - Type of execution, any name
+-DdeviceCount="1"                                               - # of devices to be used for execution.
+-Dos="windows"                                                  - OS name [android, ios, windows, mac]
+-DosVersion="10"                                                - preferred OS version
+-DbrowserName="chrome"                                          - browser name
+-DbrowserVersion="78"                                           - browser version
+-Dresolution="1280x1024"                                        - screen resolution
+-Durl="https://mob1.qa.bmo.com"                                 - mob web url
+-DtestSIT_Env="SIT2"                                            - SIT environment to be used
+-DtestData="5510290013000095/Password1!/03358007366"            - test data format: <test card>/<password><account number - optional>. Comma separated if multiple sets of data
+-DresourceFile=""                                               - resource path.
+-DuseAPI="true"                                                 - true if use API else false
+-Dlanguage="EN"                                                 - EN: English. FR: French
+-Dtoken=""                                                      - Perfecto security token
+
+
+===========================================================================
+olb / web
+===========================================================================
+-ea
+-Dtags="Regression-RequestMoney"                                - Annotations from feature files
+-DtestNames="Regression Tests"                                  - Type of execution, any name
+-DdeviceCount="1"                                               - # of devices to be used for execution.
+-DolbEnv="qa1"                                                  - OLB QA env
+-Dos="windows"                                                  - OS name [android, ios, windows, mac]
+-DosVersion="10"                                                - preferred OS version
+-DbrowserName="chrome"                                          - browser name
+-DbrowserVersion="84"                                           - browser version
+-Dresolution="1280x1024"                                        - screen resolution
+-DresourceFile=""                                               - resource path.
+-DtestData="5273350011000617/Password1!"                        - test data format: <test card>/<password><account number - optional>. Comma separated if multiple sets of data
+-DuseAPI="true"                                                 - true if use API else false
+-DtestSIT_Env="SIT2"                                            - SIT environment to be used
+-Dlanguage="EN"                                                 - EN: English. FR: French
+-Dtoken=""                                                      - Perfecto security token
